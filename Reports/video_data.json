@@ -1,69 +1,67 @@
 {
- "date": "2026-11-27",
- "dateHe": "שישי 27/11/2026",
- "tradeDateHe": "יום חמישי 26/11/2026",
- "checked": 5280,
- "pctAbove": 29,
+ "date": "2026-11-28",
+ "dateHe": "שבת 28/11/2026",
+ "tradeDateHe": "יום שישי 27/11/2026",
+ "checked": 5324,
+ "pctAbove": 31,
  "counts": {
-  "setup": 131,
-  "today": 38,
-  "touch": 33
+  "setup": 163,
+  "today": 63,
+  "touch": 53
  },
  "sectors": [
   [
    "תשתיות",
-   42
+   41
+  ],
+  [
+   "צריכה מחזורית",
+   35
   ],
   [
    "פיננסים",
    35
   ],
   [
-   "צריכה מחזורית",
-   32
-  ],
-  [
    "צריכה בסיסית",
-   31
+   33
   ],
   [
    "תקשורת ומדיה",
-   29
+   31
   ],
   [
    "בריאות",
-   29
+   30
   ],
   [
    "תעשייה",
-   27
+   30
   ],
   [
    "טכנולוגיה",
-   25
+   28
   ],
   [
    "נדל\"ן",
-   25
+   27
   ],
   [
    "אנרגיה",
-   17
+   20
   ],
   [
    "חומרי גלם",
-   16
+   20
   ]
  ],
  "top": {
   "n": 28,
-  "above": 14,
+  "above": 16,
   "below": [
    "NVDA",
    "GOOGL",
-   "AMZN",
    "TSM",
-   "META",
    "AVGO",
    "JPM",
    "MU",
@@ -71,29 +69,37 @@
    "ASML"
   ],
   "between": [
-   "TSLA"
+   "AMZN"
   ],
   "setup": [
-   "XOM"
+   "XOM",
+   "PLTR"
   ],
-  "today": [],
+  "today": [
+   "META",
+   "TSLA"
+  ],
   "touch": [],
   "leaders": [
    [
     "LLY",
-    24.0
+    23.8
    ],
    [
     "V",
-    21.1
+    22.4
    ],
    [
-    "ABBV",
-    20.9
+    "MA",
+    22.0
    ]
   ],
-  "entered": [],
-  "exited": [],
+  "entered": [
+   "PLTR"
+  ],
+  "exited": [
+   "PG"
+  ],
   "names": {
    "AAPL": "Apple Inc.",
    "MSFT": "Microsoft Corporation",
@@ -110,8 +116,8 @@
    "ANT": "Anthropic, PBC",
    "WMT": "Walmart Inc.",
    "JPM": "JP Morgan Chase & Co.",
-   "V": "Visa Inc.",
    "SKHY": "SK hynix Inc.",
+   "V": "Visa Inc.",
    "MU": "Micron Technology, Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
    "JNJ": "Johnson & Johnson",
@@ -121,8 +127,8 @@
    "ASML": "ASML Holding N.V. - New York Re",
    "COST": "Costco Wholesale Corporation",
    "KO": "Coca-Cola Company (The)",
-   "CVX": "Chevron Corporation",
-   "PG": "Procter & Gamble Company (The)"
+   "PLTR": "Palantir Technologies Inc.",
+   "CVX": "Chevron Corporation"
   }
  },
  "setups": [
@@ -131,12 +137,29 @@
    "name": "Amentum Holdings, Inc.",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 24.860000610351562,
-   "stop": 23.129490504897905,
-   "risk": 7.0,
-   "rsi": 70,
+   "close": 24.709999084472656,
+   "stop": 23.010954125515315,
+   "risk": 6.9,
+   "rsi": 68,
    "vol": 5.54,
-   "days": 1,
+   "days": 2,
+   "score": 2,
+   "conf": [
+    "vol",
+    "res"
+   ]
+  },
+  {
+   "sym": "GLOB",
+   "name": "Globant S.A.",
+   "sector": "טכנולוגיה",
+   "isTop": false,
+   "close": 51.400001525878906,
+   "stop": 47.46658374689429,
+   "risk": 7.7,
+   "rsi": 66,
+   "vol": 3.54,
+   "days": 4,
    "score": 2,
    "conf": [
     "vol",
@@ -148,12 +171,12 @@
    "name": "Valvoline Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "close": 39.029998779296875,
-   "stop": 36.77078727707885,
-   "risk": 5.8,
-   "rsi": 70,
+   "close": 38.599998474121094,
+   "stop": 36.38698056888875,
+   "risk": 5.7,
+   "rsi": 67,
    "vol": 3.19,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -165,28 +188,11 @@
    "name": "Armstrong World Industries I",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 184.8300018310547,
-   "stop": 176.2202360024074,
-   "risk": 4.7,
+   "close": 185.67999267578125,
+   "stop": 177.27913941137973,
+   "risk": 4.5,
    "rsi": 65,
    "vol": 2.51,
-   "days": 2,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  },
-  {
-   "sym": "ALH",
-   "name": "Alliance Laundry Holdings In",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "close": 25.719999313354492,
-   "stop": 24.39824463423691,
-   "risk": 5.1,
-   "rsi": 68,
-   "vol": 2.45,
    "days": 3,
    "score": 2,
    "conf": [
@@ -197,96 +203,96 @@
  ],
  "watch": [
   {
-   "sym": "DE",
-   "name": "Deere & Company",
-   "sector": "תעשייה",
+   "sym": "TXR",
+   "name": "Torex Resources Inc.",
+   "sector": "חומרי גלם",
    "isTop": false,
-   "vol": 1.79
+   "vol": 5.17
   },
   {
-   "sym": "AMX",
-   "name": "America Movil, S.A.B. de C.V",
+   "sym": "AYA",
+   "name": "Aya Gold & Silver Inc.",
+   "sector": "חומרי גלם",
+   "isTop": false,
+   "vol": 1.42
+  },
+  {
+   "sym": "TME",
+   "name": "Tencent Music Entertainment ",
    "sector": "תקשורת ומדיה",
    "isTop": false,
-   "vol": 1.76
+   "vol": 1.23
   },
   {
-   "sym": "ZGN",
-   "name": "Ermenegildo Zegna N.V.",
+   "sym": "GGB",
+   "name": "Gerdau S.A.",
+   "sector": "חומרי גלם",
+   "isTop": false,
+   "vol": 1.01
+  },
+  {
+   "sym": "BZ",
+   "name": "KANZHUN LIMITED - American D",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "vol": 0.91
+  },
+  {
+   "sym": "URBN",
+   "name": "Urban Outfitters, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "vol": 1.55
-  },
-  {
-   "sym": "CURB",
-   "name": "Curbline Properties Corp.",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "vol": 1.55
-  },
-  {
-   "sym": "COMP",
-   "name": "Compass, Inc.",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "vol": 1.55
-  },
-  {
-   "sym": "CNH",
-   "name": "CNH Industrial N.V.",
-   "sector": "תעשייה",
-   "isTop": false,
-   "vol": 1.49
+   "vol": 0.84
   }
  ],
  "touch": [
   {
-   "sym": "WOR",
-   "name": "Worthington Enterprises, Inc",
-   "sector": "תעשייה",
+   "sym": "INDB",
+   "name": "Independent Bank Corp.",
+   "sector": "פיננסים",
    "isTop": false,
    "level": "SMA150",
    "pct": -0.0
   },
   {
-   "sym": "BXP",
-   "name": "BXP, Inc.",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.1
-  },
-  {
-   "sym": "RBA",
-   "name": "RB Global, Inc.",
+   "sym": "PAC",
+   "name": "Grupo Aeroportuario Del Paci",
    "sector": "תעשייה",
    "isTop": false,
    "level": "SMA200",
    "pct": -0.1
   },
   {
-   "sym": "BBWI",
-   "name": "Bath & Body Works, Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.1
-  },
-  {
-   "sym": "CSGP",
-   "name": "CoStar Group, Inc.",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.1
-  },
-  {
-   "sym": "OTEX",
-   "name": "Open Text Corporation",
-   "sector": "טכנולוגיה",
+   "sym": "CF",
+   "name": "CF Industries Holdings, Inc.",
+   "sector": "חומרי גלם",
    "isTop": false,
    "level": "SMA150",
-   "pct": -0.2
+   "pct": -0.1
+  },
+  {
+   "sym": "CARG",
+   "name": "CarGurus, Inc.",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.1
+  },
+  {
+   "sym": "OSK",
+   "name": "Oshkosh Corporation (Holding",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.1
+  },
+  {
+   "sym": "PEP",
+   "name": "Pepsico, Inc.",
+   "sector": "צריכה בסיסית",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.1
   }
  ]
 }

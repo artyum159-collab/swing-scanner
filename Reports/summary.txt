@@ -1,5 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שישי 27/11/2026 | נתוני מסחר 26/11/2026
-סט-אפים Top 28: XOM
-סט-אפים גילוי: PLTR, PANW, INFY, TEAM, CTSH, WIT, SSNC, ZBRA, YMM, ACIW, GLOB, VZ, FOX, RCI, MTCH (+115)
-פרצו היום (מעקב): PSN, CMCSA, AMX, ALSN, ALV, GLBE, MMYT, ZGN, ABG, BTI, FRPT, MFC, AMP, RJF, SSB
-נגעו מלמטה בממוצע: IBM, GWRE, OTEX, FOUR, TME, TKO, NYT, LEN, BBWI, PEP, TAP, ARCC, OBDC, PEN, PBH (+18)
+סריקת סווינג כ״ח 28 | יום שבת 28/11/2026 | נתוני מסחר 27/11/2026
+סט-אפים Top 28: XOM, PLTR
+סט-אפים גילוי: INFY, TEAM, CTSH, WIT, SSNC, ZBRA, YMM, PSN, ACIW, GLOB, VZ, CMCSA, AMX, FOX, RCI (+146)
+פרצו היום (מעקב): META, TSLA, IBM, SHOP, TEL, XYZ, P, TDY, LOGI, INGM, OTEX, BB, FOUR, EXTR, EEFT
+נגעו מלמטה בממוצע: CRM, DT, GWRE, PATH, APP, PINS, CARG, PDD, GEF-B, LCII, PM, PEP, USB, BAP, PNFP (+38)
+שינוי ב-Top: נכנסו PLTR | יצאו PG
