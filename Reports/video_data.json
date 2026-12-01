@@ -1,63 +1,63 @@
 {
- "date": "2026-11-28",
- "dateHe": "שבת 28/11/2026",
- "tradeDateHe": "יום שישי 27/11/2026",
- "checked": 5324,
- "pctAbove": 31,
+ "date": "2026-12-01",
+ "dateHe": "שלישי 01/12/2026",
+ "tradeDateHe": "יום שלישי 01/12/2026",
+ "checked": 5308,
+ "pctAbove": 30,
  "counts": {
-  "setup": 163,
-  "today": 63,
-  "touch": 53
+  "setup": 155,
+  "today": 52,
+  "touch": 24
  },
  "sectors": [
   [
    "תשתיות",
-   41
+   38
   ],
   [
    "צריכה מחזורית",
-   35
+   34
   ],
   [
    "פיננסים",
-   35
-  ],
-  [
-   "צריכה בסיסית",
-   33
-  ],
-  [
-   "תקשורת ומדיה",
-   31
-  ],
-  [
-   "בריאות",
-   30
+   32
   ],
   [
    "תעשייה",
-   30
+   32
+  ],
+  [
+   "בריאות",
+   31
   ],
   [
    "טכנולוגיה",
-   28
+   30
   ],
   [
-   "נדל\"ן",
-   27
+   "תקשורת ומדיה",
+   30
+  ],
+  [
+   "צריכה בסיסית",
+   30
   ],
   [
    "אנרגיה",
+   29
+  ],
+  [
+   "נדל\"ן",
    20
   ],
   [
    "חומרי גלם",
-   20
+   19
   ]
  ],
  "top": {
   "n": 28,
-  "above": 16,
+  "above": 17,
   "below": [
    "NVDA",
    "GOOGL",
@@ -65,70 +65,69 @@
    "AVGO",
    "JPM",
    "MU",
-   "AMD",
    "ASML"
   ],
   "between": [
-   "AMZN"
+   "AMD"
   ],
   "setup": [
+   "AMZN",
+   "TSLA",
+   "META",
    "XOM",
    "PLTR"
   ],
-  "today": [
-   "META",
-   "TSLA"
-  ],
+  "today": [],
   "touch": [],
   "leaders": [
    [
     "LLY",
-    23.8
-   ],
-   [
-    "V",
-    22.4
+    22.0
    ],
    [
     "MA",
-    22.0
+    20.7
+   ],
+   [
+    "V",
+    20.7
    ]
   ],
   "entered": [
-   "PLTR"
+   "BRK-B"
   ],
   "exited": [
-   "PG"
+   "BRK-A"
   ],
   "names": {
    "AAPL": "Apple Inc.",
-   "MSFT": "Microsoft Corporation",
    "NVDA": "NVIDIA Corporation",
    "GOOGL": "Alphabet Inc.",
+   "MSFT": "Microsoft Corporation",
    "AMZN": "Amazon.com, Inc.",
    "TSM": "Taiwan Semiconductor Manufactur",
    "SPCX": "Space Exploration Technologies ",
-   "META": "Meta Platforms, Inc.",
    "TSLA": "Tesla, Inc.",
+   "META": "Meta Platforms, Inc.",
    "AVGO": "Broadcom Inc.",
-   "LLY": "Eli Lilly and Company",
-   "BRK-A": "Berkshire Hathaway Inc.",
    "ANT": "Anthropic, PBC",
+   "LLY": "Eli Lilly and Company",
+   "BRK-B": "Berkshire Hathaway Inc. New",
    "WMT": "Walmart Inc.",
-   "JPM": "JP Morgan Chase & Co.",
    "SKHY": "SK hynix Inc.",
-   "V": "Visa Inc.",
+   "JPM": "JP Morgan Chase & Co.",
    "MU": "Micron Technology, Inc.",
+   "V": "Visa Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
-   "JNJ": "Johnson & Johnson",
    "XOM": "ExxonMobil Holdings Corporation",
+   "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
-   "ABBV": "AbbVie Inc.",
    "ASML": "ASML Holding N.V. - New York Re",
+   "ABBV": "AbbVie Inc.",
    "COST": "Costco Wholesale Corporation",
-   "KO": "Coca-Cola Company (The)",
    "PLTR": "Palantir Technologies Inc.",
-   "CVX": "Chevron Corporation"
+   "CVX": "Chevron Corporation",
+   "KO": "Coca-Cola Company (The)"
   }
  },
  "setups": [
@@ -137,28 +136,11 @@
    "name": "Amentum Holdings, Inc.",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 24.709999084472656,
-   "stop": 23.010954125515315,
-   "risk": 6.9,
-   "rsi": 68,
+   "close": 23.979999542236328,
+   "stop": 22.265991300449226,
+   "risk": 7.1,
+   "rsi": 62,
    "vol": 5.54,
-   "days": 2,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  },
-  {
-   "sym": "GLOB",
-   "name": "Globant S.A.",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "close": 51.400001525878906,
-   "stop": 47.46658374689429,
-   "risk": 7.7,
-   "rsi": 66,
-   "vol": 3.54,
    "days": 4,
    "score": 2,
    "conf": [
@@ -167,16 +149,16 @@
    ]
   },
   {
-   "sym": "VVV",
-   "name": "Valvoline Inc.",
-   "sector": "צריכה מחזורית",
+   "sym": "TME",
+   "name": "Tencent Music Entertainment ",
+   "sector": "תקשורת ומדיה",
    "isTop": false,
-   "close": 38.599998474121094,
-   "stop": 36.38698056888875,
-   "risk": 5.7,
-   "rsi": 67,
-   "vol": 3.19,
-   "days": 5,
+   "close": 10.270000457763672,
+   "stop": 9.73885110367215,
+   "risk": 5.2,
+   "rsi": 71,
+   "vol": 2.85,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -188,111 +170,127 @@
    "name": "Armstrong World Industries I",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 185.67999267578125,
-   "stop": 177.27913941137973,
+   "close": 181.47999572753906,
+   "stop": 173.34589183561832,
    "risk": 4.5,
-   "rsi": 65,
+   "rsi": 59,
    "vol": 2.51,
-   "days": 3,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
     "res"
    ]
+  },
+  {
+   "sym": "NBIX",
+   "name": "Neurocrine Biosciences, Inc.",
+   "sector": "בריאות",
+   "isTop": false,
+   "close": 166.9600067138672,
+   "stop": 158.95187906611173,
+   "risk": 4.8,
+   "rsi": 59,
+   "vol": 6.25,
+   "days": 5,
+   "score": 1,
+   "conf": [
+    "vol"
+   ]
   }
  ],
  "watch": [
   {
-   "sym": "TXR",
-   "name": "Torex Resources Inc.",
-   "sector": "חומרי גלם",
+   "sym": "AEG",
+   "name": "Aegon Ltd. New York Registry",
+   "sector": "פיננסים",
    "isTop": false,
-   "vol": 5.17
+   "vol": 2.26
   },
   {
-   "sym": "AYA",
-   "name": "Aya Gold & Silver Inc.",
-   "sector": "חומרי גלם",
+   "sym": "CELH",
+   "name": "Celsius Holdings, Inc.",
+   "sector": "צריכה בסיסית",
    "isTop": false,
-   "vol": 1.42
+   "vol": 1.78
   },
   {
-   "sym": "TME",
-   "name": "Tencent Music Entertainment ",
-   "sector": "תקשורת ומדיה",
+   "sym": "NTAP",
+   "name": "NetApp, Inc.",
+   "sector": "טכנולוגיה",
    "isTop": false,
-   "vol": 1.23
+   "vol": 1.75
   },
   {
-   "sym": "GGB",
-   "name": "Gerdau S.A.",
-   "sector": "חומרי גלם",
-   "isTop": false,
-   "vol": 1.01
-  },
-  {
-   "sym": "BZ",
-   "name": "KANZHUN LIMITED - American D",
-   "sector": "תקשורת ומדיה",
-   "isTop": false,
-   "vol": 0.91
-  },
-  {
-   "sym": "URBN",
-   "name": "Urban Outfitters, Inc.",
+   "sym": "NCLH",
+   "name": "Norwegian Cruise Line Holdin",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "vol": 0.84
+   "vol": 1.68
+  },
+  {
+   "sym": "GWRE",
+   "name": "Guidewire Software, Inc.",
+   "sector": "טכנולוגיה",
+   "isTop": false,
+   "vol": 1.61
+  },
+  {
+   "sym": "PINS",
+   "name": "Pinterest, Inc.",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "vol": 1.59
   }
  ],
  "touch": [
   {
-   "sym": "INDB",
-   "name": "Independent Bank Corp.",
-   "sector": "פיננסים",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.0
-  },
-  {
-   "sym": "PAC",
-   "name": "Grupo Aeroportuario Del Paci",
-   "sector": "תעשייה",
+   "sym": "PDD",
+   "name": "PDD Holdings Inc.",
+   "sector": "צריכה מחזורית",
    "isTop": false,
    "level": "SMA200",
    "pct": -0.1
   },
   {
-   "sym": "CF",
-   "name": "CF Industries Holdings, Inc.",
+   "sym": "CNQ",
+   "name": "Canadian Natural Resources L",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "SXT",
+   "name": "Sensient Technologies Corpor",
    "sector": "חומרי גלם",
    "isTop": false,
    "level": "SMA150",
-   "pct": -0.1
+   "pct": -0.2
   },
   {
-   "sym": "CARG",
-   "name": "CarGurus, Inc.",
-   "sector": "תקשורת ומדיה",
+   "sym": "BN",
+   "name": "Brookfield Corporation",
+   "sector": "פיננסים",
    "isTop": false,
    "level": "SMA200",
-   "pct": -0.1
+   "pct": -0.4
   },
   {
-   "sym": "OSK",
-   "name": "Oshkosh Corporation (Holding",
-   "sector": "תעשייה",
+   "sym": "PEN",
+   "name": "Penumbra, Inc.",
+   "sector": "בריאות",
    "isTop": false,
    "level": "SMA200",
-   "pct": -0.1
+   "pct": -0.6
   },
   {
-   "sym": "PEP",
-   "name": "Pepsico, Inc.",
-   "sector": "צריכה בסיסית",
+   "sym": "OKE",
+   "name": "ONEOK, Inc.",
+   "sector": "אנרגיה",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -0.1
+   "level": "SMA150",
+   "pct": -0.7
   }
  ]
 }
