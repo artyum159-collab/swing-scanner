@@ -1,6 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שלישי 01/12/2026 | נתוני מסחר 01/12/2026
-סט-אפים Top 28: AMZN, TSLA, META, XOM, PLTR
-סט-אפים גילוי: ANET, IBM, APH, SHOP, TEL, INFY, XYZ, UI, P, TEAM, TDY, ENTG, SSNC, ZBRA, BB (+135)
-פרצו היום (מעקב): TXN, MPWR, NXPI, NTAP, GWRE, RELY, PINS, NCLH, IBP, GEF-B, STZ, CELH, AKO-A, FRPT, MFG
-נגעו מלמטה בממוצע: VSNT, IRDM, PDD, BX, BN, KKR, KB, BAP, BNT, MRX, PEN, PWR, JCI, JBTM, VSEC (+9)
-שינוי ב-Top: נכנסו BRK-B | יצאו BRK-A
+סריקת סווינג כ״ח 28 | יום חמישי 03/12/2026 | נתוני מסחר 02/12/2026
+סט-אפים Top 28: AMZN, TSLA, META, XOM
+סט-אפים גילוי: ANET, IBM, APH, SHOP, NXPI, TEL, INFY, XYZ, UI, P, TDY, ENTG, GWRE, BB, PSN (+106)
+פרצו היום (מעקב): DT, VZ, AMX, RCI, DOO, PSMT, UNFI, BN, HIG, ARCC, BNT, ESNT, NVS, CNC, UTHR
+נגעו מלמטה בממוצע: KSPI, LSCC, VSNT, CARG, PDD, RUSHA, PLNT, WFC, TD, BX, KKR, OWL, HASI, MRX, KYN (+24)
+שינוי ב-Top: נכנסו BRK-A | יצאו BRK-B
