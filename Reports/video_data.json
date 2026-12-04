@@ -1,18 +1,26 @@
 {
- "date": "2026-12-03",
- "dateHe": "חמישי 03/12/2026",
- "tradeDateHe": "יום רביעי 02/12/2026",
- "checked": 5287,
+ "date": "2026-12-04",
+ "dateHe": "שישי 04/12/2026",
+ "tradeDateHe": "יום חמישי 03/12/2026",
+ "checked": 5302,
  "pctAbove": 31,
  "counts": {
-  "setup": 125,
-  "today": 37,
-  "touch": 39
+  "setup": 117,
+  "today": 35,
+  "touch": 24
  },
  "sectors": [
   [
    "תשתיות",
-   44
+   46
+  ],
+  [
+   "תעשייה",
+   34
+  ],
+  [
+   "צריכה מחזורית",
+   33
   ],
   [
    "בריאות",
@@ -23,48 +31,40 @@
    33
   ],
   [
-   "תקשורת ומדיה",
-   32
-  ],
-  [
-   "צריכה מחזורית",
-   32
-  ],
-  [
-   "אנרגיה",
-   32
-  ],
-  [
-   "תעשייה",
-   32
-  ],
-  [
-   "פיננסים",
-   31
-  ],
-  [
    "טכנולוגיה",
    30
   ],
   [
+   "פיננסים",
+   30
+  ],
+  [
+   "תקשורת ומדיה",
+   29
+  ],
+  [
+   "אנרגיה",
+   27
+  ],
+  [
    "חומרי גלם",
-   21
+   23
   ],
   [
    "נדל\"ן",
-   21
+   23
   ]
  ],
  "top": {
   "n": 28,
-  "above": 17,
+  "above": 16,
   "below": [
    "NVDA",
    "GOOGL",
    "TSM",
    "AVGO",
-   "JPM",
    "MU",
+   "JPM",
    "ASML"
   ],
   "between": [
@@ -73,30 +73,35 @@
   "setup": [
    "AMZN",
    "TSLA",
-   "META",
-   "XOM"
+   "META"
   ],
   "today": [],
-  "touch": [],
+  "touch": [
+   [
+    "CSCO",
+    "SMA150",
+    -1.5
+   ]
+  ],
   "leaders": [
    [
     "LLY",
-    24.8
+    22.9
    ],
    [
     "V",
-    22.8
+    21.8
    ],
    [
     "MA",
-    22.5
+    21.4
    ]
   ],
   "entered": [
-   "BRK-A"
+   "CSCO"
   ],
   "exited": [
-   "BRK-B"
+   "KO"
   ],
   "names": {
    "AAPL": "Apple Inc.",
@@ -107,57 +112,40 @@
    "TSM": "Taiwan Semiconductor Manufactur",
    "SPCX": "Space Exploration Technologies ",
    "TSLA": "Tesla, Inc.",
-   "META": "Meta Platforms, Inc.",
    "AVGO": "Broadcom Inc.",
    "ANT": "Anthropic, PBC",
+   "META": "Meta Platforms, Inc.",
    "LLY": "Eli Lilly and Company",
    "BRK-A": "Berkshire Hathaway Inc.",
    "WMT": "Walmart Inc.",
    "SKHY": "SK hynix Inc.",
-   "JPM": "JP Morgan Chase & Co.",
    "MU": "Micron Technology, Inc.",
-   "V": "Visa Inc.",
+   "JPM": "JP Morgan Chase & Co.",
    "AMD": "Advanced Micro Devices, Inc.",
+   "V": "Visa Inc.",
    "XOM": "ExxonMobil Holdings Corporation",
    "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
-   "ABBV": "AbbVie Inc.",
    "ASML": "ASML Holding N.V. - New York Re",
+   "ABBV": "AbbVie Inc.",
    "COST": "Costco Wholesale Corporation",
    "PLTR": "Palantir Technologies Inc.",
-   "CVX": "Chevron Corporation",
-   "KO": "Coca-Cola Company (The)"
+   "CSCO": "Cisco Systems, Inc.",
+   "CVX": "Chevron Corporation"
   }
  },
  "setups": [
-  {
-   "sym": "AMTM",
-   "name": "Amentum Holdings, Inc.",
-   "sector": "תעשייה",
-   "isTop": false,
-   "close": 24.3799991607666,
-   "stop": 22.724134323948967,
-   "risk": 6.8,
-   "rsi": 64,
-   "vol": 5.54,
-   "days": 5,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  },
   {
    "sym": "SU",
    "name": "Suncor Energy  Inc.",
    "sector": "אנרגיה",
    "isTop": false,
-   "close": 68.08000183105469,
-   "stop": 65.23223065607378,
+   "close": 67.83000183105469,
+   "stop": 64.9874287606308,
    "risk": 4.2,
-   "rsi": 49,
+   "rsi": 48,
    "vol": 3.53,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -165,16 +153,16 @@
    ]
   },
   {
-   "sym": "RKT",
-   "name": "Rocket Companies, Inc.",
-   "sector": "פיננסים",
+   "sym": "IBM",
+   "name": "International Business Machi",
+   "sector": "טכנולוגיה",
    "isTop": false,
-   "close": 15.579999923706055,
-   "stop": 14.566864134635862,
-   "risk": 6.5,
-   "rsi": 66,
-   "vol": 3.17,
-   "days": 5,
+   "close": 274.6700134277344,
+   "stop": 262.30528923664826,
+   "risk": 4.5,
+   "rsi": 72,
+   "vol": 3.09,
+   "days": 4,
    "score": 2,
    "conf": [
     "vol",
@@ -182,16 +170,33 @@
    ]
   },
   {
-   "sym": "TME",
-   "name": "Tencent Music Entertainment ",
-   "sector": "תקשורת ומדיה",
+   "sym": "PTRN",
+   "name": "Pattern Group Inc. - Series ",
+   "sector": "צריכה מחזורית",
    "isTop": false,
-   "close": 10.350000381469727,
-   "stop": 9.834825989416425,
-   "risk": 5.0,
-   "rsi": 72,
-   "vol": 2.85,
+   "close": 23.309999465942383,
+   "stop": 21.22775878930932,
+   "risk": 8.9,
+   "rsi": 68,
+   "vol": 2.29,
    "days": 3,
+   "score": 2,
+   "conf": [
+    "vol",
+    "res"
+   ]
+  },
+  {
+   "sym": "TAC",
+   "name": "TransAlta Corporation",
+   "sector": "תשתיות",
+   "isTop": false,
+   "close": 14.890000343322754,
+   "stop": 14.02199823834111,
+   "risk": 5.8,
+   "rsi": 73,
+   "vol": 2.11,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -201,96 +206,96 @@
  ],
  "watch": [
   {
-   "sym": "DOO",
-   "name": "BRP Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "vol": 1.91
-  },
-  {
-   "sym": "VNO",
-   "name": "Vornado Realty Trust",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "vol": 1.81
-  },
-  {
-   "sym": "ESNT",
-   "name": "Essent Group Ltd.",
-   "sector": "פיננסים",
-   "isTop": false,
-   "vol": 1.73
-  },
-  {
-   "sym": "BNT",
-   "name": "Brookfield Wealth Solutions ",
-   "sector": "פיננסים",
-   "isTop": false,
-   "vol": 1.7
-  },
-  {
-   "sym": "VTMX",
-   "name": "Corporacion Inmobiliaria Ves",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "vol": 1.4
-  },
-  {
-   "sym": "BN",
-   "name": "Brookfield Corporation",
-   "sector": "פיננסים",
-   "isTop": false,
-   "vol": 1.19
-  }
- ],
- "touch": [
-  {
-   "sym": "HRMY",
-   "name": "Harmony Biosciences Holdings",
-   "sector": "בריאות",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.2
-  },
-  {
-   "sym": "KSPI",
-   "name": "Joint Stock Company Kaspi.kz",
+   "sym": "LSCC",
+   "name": "Lattice Semiconductor Corpor",
    "sector": "טכנולוגיה",
    "isTop": false,
-   "level": "SMA150",
-   "pct": -0.2
+   "vol": 4.17
   },
   {
-   "sym": "MPLX",
-   "name": "MPLX LP",
-   "sector": "אנרגיה",
+   "sym": "FTNT",
+   "name": "Fortinet, Inc.",
+   "sector": "טכנולוגיה",
    "isTop": false,
-   "level": "SMA150",
-   "pct": -0.2
+   "vol": 2.03
   },
   {
-   "sym": "VG",
-   "name": "Venture Global, Inc.",
-   "sector": "אנרגיה",
+   "sym": "VIRT",
+   "name": "Virtu Financial, Inc.",
+   "sector": "פיננסים",
    "isTop": false,
-   "level": "SMA150",
-   "pct": -0.2
+   "vol": 1.85
   },
   {
-   "sym": "TDG",
-   "name": "Transdigm Group Incorporated",
-   "sector": "תעשייה",
+   "sym": "UDR",
+   "name": "UDR, Inc.",
+   "sector": "נדל\"ן",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -0.3
+   "vol": 1.73
   },
   {
    "sym": "WMB",
    "name": "Williams Companies, Inc. (Th",
    "sector": "אנרגיה",
    "isTop": false,
-   "level": "SMA200",
+   "vol": 1.54
+  },
+  {
+   "sym": "OWL",
+   "name": "Blue Owl Capital Inc.",
+   "sector": "פיננסים",
+   "isTop": false,
+   "vol": 1.51
+  }
+ ],
+ "touch": [
+  {
+   "sym": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "sector": "טכנולוגיה",
+   "isTop": true,
+   "level": "SMA150",
+   "pct": -1.5
+  },
+  {
+   "sym": "HASI",
+   "name": "HA Sustainable Infrastructur",
+   "sector": "פיננסים",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "IRDM",
+   "name": "Iridium Communications Inc",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "KEX",
+   "name": "Kirby Corporation",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "PM",
+   "name": "Philip Morris International ",
+   "sector": "צריכה בסיסית",
+   "isTop": false,
+   "level": "SMA150",
    "pct": -0.3
+  },
+  {
+   "sym": "PEN",
+   "name": "Penumbra, Inc.",
+   "sector": "בריאות",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.4
   }
  ]
 }
