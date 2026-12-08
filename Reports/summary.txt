@@ -1,5 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שבת 05/12/2026 | נתוני מסחר 04/12/2026
-סט-אפים Top 28: TSLA
-סט-אפים גילוי: IBM, ANET, APH, SHOP, FTNT, NXPI, TEL, UI, P, TDY, ENTG, LSCC, LDOS, DT, BB (+97)
-פרצו היום (מעקב): FFIV, EEFT, RCI, GM, GLBE, AMBP, PM, ESNT, HASI, GSK, HLN, MDLN, PBH, HRMY, XPO
-נגעו מלמטה בממוצע: BDC, NTCT, CHTR, NYT, CARG, MGA, PLNT, PHIN, LCII, MNST, MZTI, KKR, HLI, EVT, PEN (+12)
+סריקת סווינג כ״ח 28 | יום שלישי 08/12/2026 | נתוני מסחר 08/12/2026
+סט-אפים Top 28: AMZN, META
+סט-אפים גילוי: FTNT, XYZ, FFIV, LSCC, LDOS, RELY, VZ, CHTR, RCI, CARG, IMAX, MCD, GM, NCLH, IBP (+50)
+פרצו היום (מעקב): MSFT, CSCO, DT, CMCSA, GLBE, KB, FRHC, PAC, MPLX, CNX, PAGP, STNG, CSGP
+נגעו מלמטה בממוצע: INGM, NYT, VSNT, WLY, PDD, MAT, MNST, TAP-A, AKO-B, L, MRX, ISRG, PEN, SOBO, TFPM (+1)
+שינוי ב-Top: נכנסו KO | יצאו CVX
