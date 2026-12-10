@@ -1,79 +1,79 @@
 {
- "date": "2026-12-09",
- "dateHe": "רביעי 09/12/2026",
- "tradeDateHe": "יום רביעי 09/12/2026",
- "checked": 5286,
- "pctAbove": 29,
+ "date": "2026-12-10",
+ "dateHe": "חמישי 10/12/2026",
+ "tradeDateHe": "יום חמישי 10/12/2026",
+ "checked": 5287,
+ "pctAbove": 26,
  "counts": {
-  "setup": 70,
-  "today": 22,
-  "touch": 13
+  "setup": 35,
+  "today": 3,
+  "touch": 8
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   36
+   34
   ],
   [
    "תשתיות",
-   36
-  ],
-  [
-   "צריכה בסיסית",
-   33
-  ],
-  [
-   "תעשייה",
    32
   ],
   [
-   "צריכה מחזורית",
-   31
-  ],
-  [
-   "בריאות",
-   31
-  ],
-  [
-   "טכנולוגיה",
+   "צריכה בסיסית",
    30
   ],
   [
-   "אנרגיה",
+   "בריאות",
    29
   ],
   [
+   "טכנולוגיה",
+   28
+  ],
+  [
+   "צריכה מחזורית",
+   28
+  ],
+  [
+   "תעשייה",
+   28
+  ],
+  [
    "פיננסים",
-   27
+   24
+  ],
+  [
+   "אנרגיה",
+   23
   ],
   [
    "נדל\"ן",
-   22
+   20
   ],
   [
    "חומרי גלם",
-   19
+   14
   ]
  ],
  "top": {
   "n": 28,
-  "above": 15,
+  "above": 14,
   "below": [
    "GOOGL",
+   "MSFT",
    "NVDA",
    "TSM",
    "AVGO",
    "TSLA",
-   "JPM",
    "MU",
+   "JPM",
    "AMD",
    "ASML"
   ],
   "between": [
-   "MSFT"
+   "AMZN"
   ],
   "setup": [
-   "AMZN",
    "META",
    "CSCO"
   ],
@@ -81,24 +81,20 @@
   "touch": [],
   "leaders": [
    [
-    "LLY",
-    24.1
+    "V",
+    20.7
    ],
    [
-    "V",
-    23.5
+    "LLY",
+    19.9
    ],
    [
     "MA",
-    22.6
+    19.6
    ]
   ],
-  "entered": [
-   "CVX"
-  ],
-  "exited": [
-   "KO"
-  ],
+  "entered": [],
+  "exited": [],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
@@ -115,8 +111,8 @@
    "BRK-A": "Berkshire Hathaway Inc.",
    "WMT": "Walmart Inc.",
    "SKHY": "SK hynix Inc.",
-   "JPM": "JP Morgan Chase & Co.",
    "MU": "Micron Technology, Inc.",
+   "JPM": "JP Morgan Chase & Co.",
    "V": "Visa Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
    "XOM": "ExxonMobil Holdings Corporation",
@@ -132,16 +128,16 @@
  },
  "setups": [
   {
-   "sym": "LSCC",
-   "name": "Lattice Semiconductor Corpor",
-   "sector": "טכנולוגיה",
+   "sym": "MOD",
+   "name": "Modexus Solutions, Inc.",
+   "sector": "תעשייה",
    "isTop": false,
-   "close": 138.0,
-   "stop": 122.5036904412346,
-   "risk": 11.2,
-   "rsi": 63,
-   "vol": 4.17,
-   "days": 4,
+   "close": 252.75999450683594,
+   "stop": 227.97199610538445,
+   "risk": 9.8,
+   "rsi": 82,
+   "vol": 10.46,
+   "days": 1,
    "score": 2,
    "conf": [
     "vol",
@@ -149,16 +145,33 @@
    ]
   },
   {
-   "sym": "UNFI",
-   "name": "United Natural Foods, Inc.",
-   "sector": "צריכה בסיסית",
+   "sym": "LSCC",
+   "name": "Lattice Semiconductor Corpor",
+   "sector": "טכנולוגיה",
    "isTop": false,
-   "close": 54.189998626708984,
-   "stop": 50.6496452323278,
-   "risk": 6.5,
-   "rsi": 62,
-   "vol": 2.67,
+   "close": 140.24000549316406,
+   "stop": 124.84450382542036,
+   "risk": 11.0,
+   "rsi": 64,
+   "vol": 4.17,
    "days": 5,
+   "score": 2,
+   "conf": [
+    "vol",
+    "res"
+   ]
+  },
+  {
+   "sym": "FRHC",
+   "name": "Freedom Holding Corp.",
+   "sector": "פיננסים",
+   "isTop": false,
+   "close": 192.8800048828125,
+   "stop": 167.2428656002959,
+   "risk": 13.3,
+   "rsi": 60,
+   "vol": 2.43,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -170,127 +183,90 @@
    "name": "Comcast Corporation",
    "sector": "תקשורת ומדיה",
    "isTop": false,
-   "close": 27.145000457763672,
-   "stop": 25.89473783932368,
-   "risk": 4.6,
-   "rsi": 67,
+   "close": 26.360000610351562,
+   "stop": 25.091637765525654,
+   "risk": 4.8,
+   "rsi": 60,
    "vol": 2.0,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
     "res"
    ]
-  },
-  {
-   "sym": "VTMX",
-   "name": "Corporacion Inmobiliaria Ves",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "close": 35.328880310058594,
-   "stop": 34.07425398478323,
-   "risk": 3.6,
-   "rsi": 48,
-   "vol": 2.51,
-   "days": 5,
-   "score": 1,
-   "conf": [
-    "vol"
-   ]
   }
  ],
  "watch": [
   {
-   "sym": "MOD",
-   "name": "Modexus Solutions, Inc.",
+   "sym": "CPRT",
+   "name": "Copart, Inc.",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 7.22
+   "vol": 0.89
   },
   {
-   "sym": "CHWY",
-   "name": "Chewy, Inc.",
-   "sector": "צריכה מחזורית",
+   "sym": "VSNT",
+   "name": "Versant Media Group, Inc.",
+   "sector": "תקשורת ומדיה",
    "isTop": false,
-   "vol": 3.87
+   "vol": 0.79
   },
   {
-   "sym": "SNPS",
-   "name": "Synopsys, Inc.",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "vol": 1.32
-  },
-  {
-   "sym": "AERO",
-   "name": "Grupo Aeromexico, S.A.B. de ",
+   "sym": "NOC",
+   "name": "Northrop Grumman Corporation",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 0.77
-  },
-  {
-   "sym": "SHAK",
-   "name": "Shake Shack, Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "vol": 0.65
-  },
-  {
-   "sym": "ABG",
-   "name": "Asbury Automotive Group Inc",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "vol": 0.61
+   "vol": 0.41
   }
  ],
  "touch": [
   {
-   "sym": "KYN",
-   "name": "Kayne Anderson MLP/Midstream",
-   "sector": "פיננסים",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.2
-  },
-  {
-   "sym": "PEN",
-   "name": "Penumbra, Inc.",
-   "sector": "בריאות",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.3
-  },
-  {
-   "sym": "CNA",
-   "name": "CNA Financial Corporation",
-   "sector": "פיננסים",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.5
-  },
-  {
-   "sym": "ISRG",
-   "name": "Intuitive Surgical, Inc.",
-   "sector": "בריאות",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.7
-  },
-  {
-   "sym": "LCII",
-   "name": "LCI Industries",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.9
-  },
-  {
-   "sym": "JOE",
-   "name": "St. Joe Company (The)",
+   "sym": "CTRE",
+   "name": "CareTrust REIT, Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
    "level": "SMA200",
-   "pct": -1.0
+   "pct": -1.1
+  },
+  {
+   "sym": "HGV",
+   "name": "Hilton Grand Vacations Inc.",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.0
+  },
+  {
+   "sym": "IRDM",
+   "name": "Iridium Communications Inc",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.1
+  },
+  {
+   "sym": "EQNR",
+   "name": "Equinor ASA",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.2
+  },
+  {
+   "sym": "ATRO",
+   "name": "Astronics Corporation",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.5
+  },
+  {
+   "sym": "CASY",
+   "name": "Caseys General Stores, Inc.",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.6
   }
  ]
 }
