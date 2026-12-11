@@ -1,5 +1,6 @@
-סריקת סווינג כ״ח 28 | יום חמישי 10/12/2026 | נתוני מסחר 10/12/2026
+סריקת סווינג כ״ח 28 | יום שישי 11/12/2026 | נתוני מסחר 11/12/2026
 סט-אפים Top 28: META, CSCO
-סט-אפים גילוי: FTNT, SNPS, LSCC, LDOS, APP, CMCSA, CHTR, RCI, NYT, IMAX, MCD, PHM, ALV, ABG, CELH (+18)
-פרצו היום (מעקב): VSNT, NOC, CPRT
-נגעו מלמטה בממוצע: AKAM, IRDM, CASY, DOO, HGV, ATRO, EQNR, CTRE
+סט-אפים גילוי: APP, CMCSA, CHTR, RCI, VSNT, CHWY, ABG, CPB, FRHC, MDLN, TDG, CPRT, MOD, MMS, AERO (+1)
+פרצו היום (מעקב): JNJ, FFIV, NYT, PSO, BZ, CARG, PDD, GM, PHM, ALV, WH, PRMB, PSMT, SNN, PEN
+נגעו מלמטה בממוצע: MPWR, PINS, MGA, MAT, HSY, CTRE, ADC, HTO
+שינוי ב-Top: נכנסו KO | יצאו CVX
