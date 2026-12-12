@@ -1,13 +1,13 @@
 {
- "date": "2026-12-11",
- "dateHe": "שישי 11/12/2026",
+ "date": "2026-12-12",
+ "dateHe": "שבת 12/12/2026",
  "tradeDateHe": "יום שישי 11/12/2026",
- "checked": 5293,
+ "checked": 5318,
  "pctAbove": 26,
  "counts": {
   "setup": 18,
-  "today": 40,
-  "touch": 8
+  "today": 39,
+  "touch": 9
  },
  "sectors": [
   [
@@ -24,7 +24,7 @@
   ],
   [
    "תעשייה",
-   29
+   28
   ],
   [
    "צריכה מחזורית",
@@ -85,7 +85,7 @@
   "leaders": [
    [
     "V",
-    20.3
+    20.4
    ],
    [
     "LLY",
@@ -96,12 +96,8 @@
     19.3
    ]
   ],
-  "entered": [
-   "KO"
-  ],
-  "exited": [
-   "CVX"
-  ],
+  "entered": [],
+  "exited": [],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
@@ -122,8 +118,8 @@
    "JPM": "JP Morgan Chase & Co.",
    "V": "Visa Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
-   "JNJ": "Johnson & Johnson",
    "XOM": "ExxonMobil Holdings Corporation",
+   "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
    "ABBV": "AbbVie Inc.",
    "ASML": "ASML Holding N.V. - New York Re",
@@ -140,7 +136,7 @@
    "sector": "תעשייה",
    "isTop": false,
    "close": 253.0,
-   "stop": 229.82338921611264,
+   "stop": 229.81803174628146,
    "risk": 9.2,
    "rsi": 82,
    "vol": 10.46,
@@ -156,8 +152,8 @@
    "name": "Chewy, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "close": 26.700000762939453,
-   "stop": 24.686890616787153,
+   "close": 26.719999313354492,
+   "stop": 24.706889167202192,
    "risk": 7.5,
    "rsi": 73,
    "vol": 6.77,
@@ -174,7 +170,7 @@
    "sector": "תקשורת ומדיה",
    "isTop": false,
    "close": 448.5299987792969,
-   "stop": 410.76182678402176,
+   "stop": 410.7607543091334,
    "risk": 8.4,
    "rsi": 67,
    "vol": 2.34,
@@ -191,7 +187,7 @@
    "sector": "תקשורת ומדיה",
    "isTop": false,
    "close": 26.3799991607666,
-   "stop": 25.107259319342827,
+   "stop": 25.106723490616194,
    "risk": 4.8,
    "rsi": 60,
    "vol": 2.0,
@@ -209,42 +205,42 @@
    "name": "LATAM Airlines Group S.A.",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 2.44
+   "vol": 2.8
   },
   {
    "sym": "ATRO",
    "name": "Astronics Corporation",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 2.15
+   "vol": 2.58
   },
   {
    "sym": "RYAAY",
    "name": "Ryanair Holdings plc",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 2.07
+   "vol": 2.11
   },
   {
    "sym": "UAL",
    "name": "United Airlines Holdings, In",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 1.91
+   "vol": 2.04
   },
   {
-   "sym": "PSMT",
-   "name": "PriceSmart, Inc.",
-   "sector": "צריכה בסיסית",
+   "sym": "FSS",
+   "name": "Federal Signal Corporation",
+   "sector": "תעשייה",
    "isTop": false,
-   "vol": 1.76
+   "vol": 1.99
   },
   {
    "sym": "DAL",
    "name": "Delta Air Lines, Inc.",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 1.64
+   "vol": 1.97
   }
  ],
  "touch": [
@@ -260,6 +256,14 @@
    "sym": "CTRE",
    "name": "CareTrust REIT, Inc.",
    "sector": "נדל\"ן",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.1
+  },
+  {
+   "sym": "PEN",
+   "name": "Penumbra, Inc.",
+   "sector": "בריאות",
    "isTop": false,
    "level": "SMA200",
    "pct": -0.1
@@ -286,15 +290,7 @@
    "sector": "נדל\"ן",
    "isTop": false,
    "level": "SMA200",
-   "pct": -1.9
-  },
-  {
-   "sym": "HSY",
-   "name": "The Hershey Company",
-   "sector": "צריכה בסיסית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -2.3
+   "pct": -1.8
   }
  ]
 }
