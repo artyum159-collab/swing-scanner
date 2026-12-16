@@ -1,5 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שבת 12/12/2026 | נתוני מסחר 11/12/2026
-סט-אפים Top 28: META, CSCO
-סט-אפים גילוי: APP, CMCSA, CHTR, RCI, VSNT, CHWY, ABG, CPB, FRHC, MDLN, TDG, CPRT, MOD, MMS, AERO (+1)
-פרצו היום (מעקב): JNJ, FFIV, NYT, PSO, BZ, CARG, PDD, GM, PHM, ALV, WH, PRMB, PSMT, SNN, TMDX
-נגעו מלמטה בממוצע: MPWR, PINS, MGA, MAT, HSY, PEN, CTRE, ADC, HTO
+סריקת סווינג כ״ח 28 | יום רביעי 16/12/2026 | נתוני מסחר 15/12/2026
+סט-אפים Top 28: CSCO
+סט-אפים גילוי: SNPS, APP, CMCSA, PSO, SBUX, CASY, CHWY, FRHC, UTHR, SOLV, SNN, PEN, TMDX, TDG, ESLT (+8)
+פרצו היום (מעקב): FFIV, ESTC, IRDM, ILMN, HAFN, NMM, WPM, CURB, AQN
+נגעו מלמטה בממוצע: TSLA, JBS, PPC, HRMY, JBTM, ELS, ADC
+שינוי ב-Top: נכנסו BRK-B | יצאו BRK-A
