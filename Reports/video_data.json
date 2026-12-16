@@ -1,13 +1,13 @@
 {
  "date": "2026-12-16",
  "dateHe": "רביעי 16/12/2026",
- "tradeDateHe": "יום שלישי 15/12/2026",
- "checked": 5328,
- "pctAbove": 23,
+ "tradeDateHe": "יום רביעי 16/12/2026",
+ "checked": 5335,
+ "pctAbove": 22,
  "counts": {
   "setup": 24,
-  "today": 9,
-  "touch": 7
+  "today": 14,
+  "touch": 4
  },
  "sectors": [
   [
@@ -20,23 +20,23 @@
   ],
   [
    "צריכה בסיסית",
-   27
+   26
   ],
   [
    "טכנולוגיה",
    25
   ],
   [
-   "תשתיות",
-   25
-  ],
-  [
    "צריכה מחזורית",
-   23
+   22
   ],
   [
    "תעשייה",
-   23
+   22
+  ],
+  [
+   "תשתיות",
+   21
   ],
   [
    "פיננסים",
@@ -44,7 +44,7 @@
   ],
   [
    "נדל\"ן",
-   19
+   18
   ],
   [
    "חומרי גלם",
@@ -62,8 +62,10 @@
    "GOOGL",
    "MSFT",
    "NVDA",
+   "AMZN",
    "AVGO",
    "TSM",
+   "TSLA",
    "MU",
    "JPM",
    "AMD",
@@ -71,39 +73,30 @@
    "ASML"
   ],
   "between": [
-   "AMZN",
    "JNJ"
   ],
-  "setup": [
-   "CSCO"
-  ],
+  "setup": [],
   "today": [],
-  "touch": [
-   [
-    "TSLA",
-    "SMA200",
-    -3.5
-   ]
-  ],
+  "touch": [],
   "leaders": [
    [
-    "LLY",
-    17.5
+    "V",
+    16.8
    ],
    [
-    "V",
-    16.6
+    "LLY",
+    16.3
    ],
    [
     "MA",
-    15.2
+    15.3
    ]
   ],
   "entered": [
-   "BRK-B"
+   "PG"
   ],
   "exited": [
-   "BRK-A"
+   "KO"
   ],
   "names": {
    "AAPL": "Apple Inc.",
@@ -128,12 +121,12 @@
    "JNJ": "Johnson & Johnson",
    "XOM": "ExxonMobil Holdings Corporation",
    "MA": "Mastercard Incorporated",
-   "ABBV": "AbbVie Inc.",
    "ASML": "ASML Holding N.V. - New York Re",
+   "ABBV": "AbbVie Inc.",
    "CSCO": "Cisco Systems, Inc.",
    "COST": "Costco Wholesale Corporation",
    "PLTR": "Palantir Technologies Inc.",
-   "KO": "Coca-Cola Company (The)"
+   "PG": "Procter & Gamble Company (The)"
   }
  },
  "setups": [
@@ -142,12 +135,12 @@
    "name": "Modexus Solutions, Inc.",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 253.1999969482422,
-   "stop": 232.96511010311104,
-   "risk": 8.0,
+   "close": 253.08999633789062,
+   "stop": 234.20938647060646,
+   "risk": 7.5,
    "rsi": 82,
    "vol": 10.46,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -159,12 +152,12 @@
    "name": "Chewy, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "close": 26.100000381469727,
-   "stop": 24.011140169419626,
-   "risk": 8.0,
-   "rsi": 66,
+   "close": 25.920000076293945,
+   "stop": 23.9069190764946,
+   "risk": 7.8,
+   "rsi": 65,
    "vol": 6.77,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -176,128 +169,111 @@
    "name": "Astronics Corporation",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 70.69000244140625,
-   "stop": 65.99065045458872,
-   "risk": 6.6,
-   "rsi": 67,
+   "close": 71.25,
+   "stop": 66.63061664043586,
+   "risk": 6.5,
+   "rsi": 68,
    "vol": 2.58,
-   "days": 2,
+   "days": 3,
    "score": 2,
    "conf": [
     "vol",
     "res"
    ]
   },
-  {
-   "sym": "VNO",
-   "name": "Vornado Realty Trust",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "close": 37.150001525878906,
-   "stop": 35.46503464008595,
-   "risk": 4.5,
-   "rsi": 61,
-   "vol": 2.04,
-   "days": 2,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  }
- ],
- "watch": [
   {
    "sym": "IRDM",
    "name": "Iridium Communications Inc",
    "sector": "תקשורת ומדיה",
    "isTop": false,
-   "vol": 6.06
-  },
+   "close": 47.720001220703125,
+   "stop": 45.684693314946415,
+   "risk": 4.3,
+   "rsi": 61,
+   "vol": 6.3,
+   "days": 1,
+   "score": 1,
+   "conf": [
+    "vol"
+   ]
+  }
+ ],
+ "watch": [
   {
-   "sym": "CURB",
-   "name": "Curbline Properties Corp.",
-   "sector": "נדל\"ן",
+   "sym": "WOR",
+   "name": "Worthington Enterprises, Inc",
+   "sector": "תעשייה",
    "isTop": false,
-   "vol": 1.43
+   "vol": 1.42
   },
   {
-   "sym": "ILMN",
-   "name": "Illumina, Inc.",
-   "sector": "בריאות",
+   "sym": "ALSN",
+   "name": "Allison Transmission Holding",
+   "sector": "צריכה מחזורית",
    "isTop": false,
-   "vol": 1.13
+   "vol": 0.2
   },
   {
-   "sym": "FFIV",
-   "name": "F5, Inc.",
+   "sym": "EMR",
+   "name": "Emerson Electric Company",
+   "sector": "תעשייה",
+   "isTop": false,
+   "vol": 0.19
+  },
+  {
+   "sym": "MPWR",
+   "name": "Monolithic Power Systems, In",
    "sector": "טכנולוגיה",
    "isTop": false,
-   "vol": 1.12
+   "vol": 0.19
   },
   {
-   "sym": "NMM",
-   "name": "Navios Maritime Partners LP",
-   "sector": "תעשייה",
+   "sym": "PBA",
+   "name": "Pembina Pipeline Corp.",
+   "sector": "אנרגיה",
    "isTop": false,
-   "vol": 1.07
+   "vol": 0.18
   },
   {
-   "sym": "HAFN",
-   "name": "Hafnia Limited",
-   "sector": "תעשייה",
+   "sym": "PYPL",
+   "name": "PayPal Holdings, Inc.",
+   "sector": "פיננסים",
    "isTop": false,
-   "vol": 1.06
+   "vol": 0.16
   }
  ],
  "touch": [
   {
-   "sym": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": true,
-   "level": "SMA200",
-   "pct": -3.5
+   "sym": "EQIX",
+   "name": "Equinix, Inc.",
+   "sector": "נדל\"ן",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -1.0
   },
   {
-   "sym": "JBS",
-   "name": "JBS N.V.",
+   "sym": "TAP-A",
+   "name": "Molson Coors Beverage Compan",
    "sector": "צריכה בסיסית",
    "isTop": false,
    "level": "SMA200",
-   "pct": -1.1
+   "pct": -1.0
   },
   {
-   "sym": "JBTM",
-   "name": "JBT Marel Corporation",
-   "sector": "תעשייה",
+   "sym": "HRMY",
+   "name": "Harmony Biosciences Holdings",
+   "sector": "בריאות",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -1.2
+   "level": "SMA150",
+   "pct": -2.5
   },
   {
-   "sym": "PPC",
-   "name": "Pilgrim's Pride Corporation",
-   "sector": "צריכה בסיסית",
+   "sym": "AKAM",
+   "name": "Akamai Technologies, Inc.",
+   "sector": "טכנולוגיה",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -1.8
-  },
-  {
-   "sym": "ADC",
-   "name": "Agree Realty Corporation",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -2.0
-  },
-  {
-   "sym": "ELS",
-   "name": "Equity Lifestyle Properties,",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -2.2
+   "level": "SMA150",
+   "pct": -3.1
   }
  ]
 }
