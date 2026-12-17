@@ -1,22 +1,22 @@
 {
- "date": "2026-12-16",
- "dateHe": "רביעי 16/12/2026",
+ "date": "2026-12-17",
+ "dateHe": "חמישי 17/12/2026",
  "tradeDateHe": "יום רביעי 16/12/2026",
- "checked": 5335,
- "pctAbove": 22,
+ "checked": 5325,
+ "pctAbove": 23,
  "counts": {
-  "setup": 24,
-  "today": 14,
-  "touch": 4
+  "setup": 23,
+  "today": 24,
+  "touch": 8
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   32
+   33
   ],
   [
    "בריאות",
-   29
+   28
   ],
   [
    "צריכה בסיסית",
@@ -28,27 +28,27 @@
   ],
   [
    "צריכה מחזורית",
-   22
+   23
   ],
   [
    "תעשייה",
-   22
-  ],
-  [
-   "תשתיות",
-   21
+   23
   ],
   [
    "פיננסים",
    20
   ],
   [
+   "תשתיות",
+   20
+  ],
+  [
    "נדל\"ן",
-   18
+   16
   ],
   [
    "חומרי גלם",
-   10
+   11
   ],
   [
    "אנרגיה",
@@ -57,46 +57,53 @@
  ],
  "top": {
   "n": 28,
-  "above": 12,
+  "above": 11,
   "below": [
    "GOOGL",
    "MSFT",
    "NVDA",
-   "AMZN",
-   "AVGO",
    "TSM",
    "TSLA",
-   "MU",
    "JPM",
-   "AMD",
    "XOM",
    "ASML"
   ],
   "between": [
+   "AMZN",
+   "MU",
+   "AMD",
    "JNJ"
   ],
   "setup": [],
   "today": [],
-  "touch": [],
+  "touch": [
+   [
+    "AVGO",
+    "SMA150",
+    -2.1
+   ]
+  ],
   "leaders": [
    [
     "V",
-    16.8
+    16.9
+   ],
+   [
+    "PLTR",
+    16.2
    ],
    [
     "LLY",
-    16.3
-   ],
-   [
-    "MA",
-    15.3
+    15.9
    ]
   ],
   "entered": [
-   "PG"
+   "BRK-A",
+   "KO"
   ],
   "exited": [
-   "KO"
+   "BRK-B",
+   "PG"
   ],
   "names": {
    "AAPL": "Apple Inc.",
@@ -107,11 +114,11 @@
    "SPCX": "Space Exploration Technologies ",
    "ANT": "Anthropic, PBC",
    "META": "Meta Platforms, Inc.",
-   "AVGO": "Broadcom Inc.",
    "TSM": "Taiwan Semiconductor Manufactur",
+   "AVGO": "Broadcom Inc.",
    "TSLA": "Tesla, Inc.",
+   "BRK-A": "Berkshire Hathaway Inc.",
    "LLY": "Eli Lilly and Company",
-   "BRK-B": "Berkshire Hathaway Inc. New",
    "WMT": "Walmart Inc.",
    "MU": "Micron Technology, Inc.",
    "SKHY": "SK hynix Inc.",
@@ -126,7 +133,7 @@
    "CSCO": "Cisco Systems, Inc.",
    "COST": "Costco Wholesale Corporation",
    "PLTR": "Palantir Technologies Inc.",
-   "PG": "Procter & Gamble Company (The)"
+   "KO": "Coca-Cola Company (The)"
   }
  },
  "setups": [
@@ -136,7 +143,7 @@
    "sector": "תעשייה",
    "isTop": false,
    "close": 253.08999633789062,
-   "stop": 234.20938647060646,
+   "stop": 234.1761724464692,
    "risk": 7.5,
    "rsi": 82,
    "vol": 10.46,
@@ -152,10 +159,10 @@
    "name": "Chewy, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
-   "close": 25.920000076293945,
-   "stop": 23.9069190764946,
-   "risk": 7.8,
-   "rsi": 65,
+   "close": 25.530000686645508,
+   "stop": 23.48855897942657,
+   "risk": 8.0,
+   "rsi": 63,
    "vol": 6.77,
    "days": 5,
    "score": 2,
@@ -169,8 +176,8 @@
    "name": "Astronics Corporation",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 71.25,
-   "stop": 66.63061664043586,
+   "close": 71.79000091552734,
+   "stop": 67.11061781754248,
    "risk": 6.5,
    "rsi": 68,
    "vol": 2.58,
@@ -186,11 +193,11 @@
    "name": "Iridium Communications Inc",
    "sector": "תקשורת ומדיה",
    "isTop": false,
-   "close": 47.720001220703125,
-   "stop": 45.684693314946415,
+   "close": 48.459999084472656,
+   "stop": 46.35719106427476,
    "risk": 4.3,
-   "rsi": 61,
-   "vol": 6.3,
+   "rsi": 65,
+   "vol": 13.21,
    "days": 1,
    "score": 1,
    "conf": [
@@ -204,68 +211,84 @@
    "name": "Worthington Enterprises, Inc",
    "sector": "תעשייה",
    "isTop": false,
-   "vol": 1.42
-  },
-  {
-   "sym": "ALSN",
-   "name": "Allison Transmission Holding",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "vol": 0.2
-  },
-  {
-   "sym": "EMR",
-   "name": "Emerson Electric Company",
-   "sector": "תעשייה",
-   "isTop": false,
-   "vol": 0.19
-  },
-  {
-   "sym": "MPWR",
-   "name": "Monolithic Power Systems, In",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "vol": 0.19
+   "vol": 5.49
   },
   {
    "sym": "PBA",
    "name": "Pembina Pipeline Corp.",
    "sector": "אנרגיה",
    "isTop": false,
-   "vol": 0.18
+   "vol": 2.1
+  },
+  {
+   "sym": "EMR",
+   "name": "Emerson Electric Company",
+   "sector": "תעשייה",
+   "isTop": false,
+   "vol": 1.89
+  },
+  {
+   "sym": "ALSN",
+   "name": "Allison Transmission Holding",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
+   "vol": 1.71
+  },
+  {
+   "sym": "CXW",
+   "name": "CoreCivic, Inc.",
+   "sector": "תעשייה",
+   "isTop": false,
+   "vol": 1.49
   },
   {
    "sym": "PYPL",
    "name": "PayPal Holdings, Inc.",
    "sector": "פיננסים",
    "isTop": false,
-   "vol": 0.16
+   "vol": 1.35
   }
  ],
  "touch": [
+  {
+   "sym": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "טכנולוגיה",
+   "isTop": true,
+   "level": "SMA150",
+   "pct": -2.1
+  },
+  {
+   "sym": "JBTM",
+   "name": "JBT Marel Corporation",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.1
+  },
   {
    "sym": "EQIX",
    "name": "Equinix, Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
    "level": "SMA150",
-   "pct": -1.0
+   "pct": -0.2
   },
   {
-   "sym": "TAP-A",
-   "name": "Molson Coors Beverage Compan",
+   "sym": "GNRC",
+   "name": "Generac Holdlings Inc.",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.7
+  },
+  {
+   "sym": "PPC",
+   "name": "Pilgrim's Pride Corporation",
    "sector": "צריכה בסיסית",
    "isTop": false,
    "level": "SMA200",
-   "pct": -1.0
-  },
-  {
-   "sym": "HRMY",
-   "name": "Harmony Biosciences Holdings",
-   "sector": "בריאות",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -2.5
+   "pct": -1.3
   },
   {
    "sym": "AKAM",
@@ -273,7 +296,7 @@
    "sector": "טכנולוגיה",
    "isTop": false,
    "level": "SMA150",
-   "pct": -3.1
+   "pct": -2.1
   }
  ]
 }
