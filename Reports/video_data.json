@@ -1,109 +1,107 @@
 {
- "date": "2026-12-18",
- "dateHe": "שישי 18/12/2026",
- "tradeDateHe": "יום חמישי 17/12/2026",
- "checked": 5358,
- "pctAbove": 25,
+ "date": "2026-12-19",
+ "dateHe": "שבת 19/12/2026",
+ "tradeDateHe": "יום שישי 18/12/2026",
+ "checked": 5292,
+ "pctAbove": 26,
  "counts": {
-  "setup": 37,
-  "today": 57,
-  "touch": 14
+  "setup": 86,
+  "today": 49,
+  "touch": 34
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   33
+   35
+  ],
+  [
+   "טכנולוגיה",
+   30
   ],
   [
    "בריאות",
    30
   ],
   [
-   "טכנולוגיה",
-   27
+   "צריכה בסיסית",
+   29
   ],
   [
-   "צריכה בסיסית",
+   "צריכה מחזורית",
    27
   ],
   [
    "תעשייה",
-   26
-  ],
-  [
-   "צריכה מחזורית",
-   25
+   27
   ],
   [
    "תשתיות",
-   24
+   26
   ],
   [
    "פיננסים",
-   21
+   22
+  ],
+  [
+   "אנרגיה",
+   20
   ],
   [
    "נדל\"ן",
    20
   ],
   [
-   "אנרגיה",
-   15
-  ],
-  [
    "חומרי גלם",
-   12
+   14
   ]
  ],
  "top": {
   "n": 28,
-  "above": 14,
+  "above": 16,
   "below": [
    "GOOGL",
    "NVDA",
-   "MSFT",
    "TSM",
    "JPM",
    "XOM",
    "ASML"
   ],
   "between": [
+   "MSFT",
    "MU",
    "JNJ"
   ],
-  "setup": [],
-  "today": [
+  "setup": [
    "AMZN",
    "AVGO"
   ],
-  "touch": [
-   [
-    "TSLA",
-    "SMA200",
-    -0.8
-   ],
-   [
-    "AMD",
-    "SMA150",
-    -0.4
-   ]
+  "today": [
+   "TSLA",
+   "AMD"
   ],
+  "touch": [],
   "leaders": [
    [
     "PLTR",
-    23.6
+    29.4
    ],
    [
     "CSCO",
-    18.9
+    24.1
    ],
    [
     "V",
-    18.1
+    19.2
    ]
   ],
-  "entered": [],
-  "exited": [],
+  "entered": [
+   "BRK-B",
+   "PG"
+  ],
+  "exited": [
+   "BRK-A",
+   "KO"
+  ],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
@@ -111,16 +109,16 @@
    "MSFT": "Microsoft Corporation",
    "AMZN": "Amazon.com, Inc.",
    "SPCX": "Space Exploration Technologies ",
+   "ANT": "Anthropic, PBC",
    "AVGO": "Broadcom Inc.",
    "TSM": "Taiwan Semiconductor Manufactur",
-   "ANT": "Anthropic, PBC",
    "META": "Meta Platforms, Inc.",
    "TSLA": "Tesla, Inc.",
-   "BRK-A": "Berkshire Hathaway Inc.",
+   "BRK-B": "Berkshire Hathaway Inc. New",
    "LLY": "Eli Lilly and Company",
-   "MU": "Micron Technology, Inc.",
-   "SKHY": "SK hynix Inc.",
    "WMT": "Walmart Inc.",
+   "SKHY": "SK hynix Inc.",
+   "MU": "Micron Technology, Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
    "JPM": "JP Morgan Chase & Co.",
    "V": "Visa Inc.",
@@ -128,173 +126,175 @@
    "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
    "ASML": "ASML Holding N.V. - New York Re",
-   "ABBV": "AbbVie Inc.",
    "CSCO": "Cisco Systems, Inc.",
+   "ABBV": "AbbVie Inc.",
    "PLTR": "Palantir Technologies Inc.",
    "COST": "Costco Wholesale Corporation",
-   "KO": "Coca-Cola Company (The)"
+   "PG": "Procter & Gamble Company (The)"
   }
  },
  "setups": [
   {
-   "sym": "ATRO",
-   "name": "Astronics Corporation",
-   "sector": "תעשייה",
+   "sym": "ACGL",
+   "name": "Arch Capital Group Ltd.",
+   "sector": "פיננסים",
    "isTop": false,
-   "close": 74.1500015258789,
-   "stop": 69.36021705711963,
-   "risk": 6.5,
-   "rsi": 72,
-   "vol": 2.58,
-   "days": 4,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  },
-  {
-   "sym": "VNO",
-   "name": "Vornado Realty Trust",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "close": 37.2599983215332,
-   "stop": 35.55765144022025,
-   "risk": 4.6,
-   "rsi": 61,
-   "vol": 2.04,
-   "days": 4,
-   "score": 2,
-   "conf": [
-    "vol",
-    "res"
-   ]
-  },
-  {
-   "sym": "IRDM",
-   "name": "Iridium Communications Inc",
-   "sector": "תקשורת ומדיה",
-   "isTop": false,
-   "close": 48.459999084472656,
-   "stop": 46.50739163714662,
-   "risk": 4.0,
-   "rsi": 65,
-   "vol": 13.21,
-   "days": 2,
-   "score": 1,
-   "conf": [
-    "vol"
-   ]
-  },
-  {
-   "sym": "WOR",
-   "name": "Worthington Enterprises, Inc",
-   "sector": "תעשייה",
-   "isTop": false,
-   "close": 65.9800033569336,
-   "stop": 62.09013879776607,
-   "risk": 5.9,
-   "rsi": 66,
-   "vol": 5.49,
+   "close": 100.19000244140625,
+   "stop": 97.06485405524926,
+   "risk": 3.1,
+   "rsi": 36,
+   "vol": 4.31,
    "days": 1,
-   "score": 1,
+   "score": 2,
    "conf": [
-    "vol"
+    "vol",
+    "rsi"
    ]
-  }
- ],
- "watch": [
-  {
-   "sym": "TAP-A",
-   "name": "Molson Coors Beverage Compan",
-   "sector": "צריכה בסיסית",
-   "isTop": false,
-   "vol": 4.61
-  },
-  {
-   "sym": "SSNC",
-   "name": "SS&C Technologies Holdings, ",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "vol": 2.45
   },
   {
    "sym": "HHH",
    "name": "Howard Hughes Holdings Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
-   "vol": 1.68
+   "close": 72.08999633789062,
+   "stop": 67.92279847985078,
+   "risk": 5.8,
+   "rsi": 43,
+   "vol": 3.42,
+   "days": 1,
+   "score": 2,
+   "conf": [
+    "vol",
+    "rsi"
+   ]
   },
   {
-   "sym": "ACGL",
-   "name": "Arch Capital Group Ltd.",
+   "sym": "CINF",
+   "name": "Cincinnati Financial Corpora",
    "sector": "פיננסים",
    "isTop": false,
-   "vol": 1.57
+   "close": 176.57000732421875,
+   "stop": 171.20938368136564,
+   "risk": 3.0,
+   "rsi": 39,
+   "vol": 2.95,
+   "days": 1,
+   "score": 2,
+   "conf": [
+    "vol",
+    "rsi"
+   ]
   },
   {
-   "sym": "HRMY",
-   "name": "Harmony Biosciences Holdings",
-   "sector": "בריאות",
-   "isTop": false,
-   "vol": 1.53
-  },
-  {
-   "sym": "TNET",
-   "name": "TriNet Group, Inc.",
-   "sector": "תעשייה",
-   "isTop": false,
-   "vol": 1.51
-  }
- ],
- "touch": [
-  {
-   "sym": "AMD",
-   "name": "Advanced Micro Devices, Inc.",
+   "sym": "AVGO",
+   "name": "Broadcom Inc.",
    "sector": "טכנולוגיה",
    "isTop": true,
-   "level": "SMA150",
-   "pct": -0.4
-  },
+   "close": 391.04998779296875,
+   "stop": 362.6918376498451,
+   "risk": 7.3,
+   "rsi": 67,
+   "vol": 2.93,
+   "days": 1,
+   "score": 2,
+   "conf": [
+    "vol",
+    "res"
+   ]
+  }
+ ],
+ "watch": [
   {
-   "sym": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": true,
-   "level": "SMA200",
-   "pct": -0.8
-  },
-  {
-   "sym": "IEX",
-   "name": "IDEX Corporation",
-   "sector": "תעשייה",
+   "sym": "COLD",
+   "name": "Americold Realty Trust, Inc.",
+   "sector": "נדל\"ן",
    "isTop": false,
-   "level": "SMA150",
-   "pct": -0.1
+   "vol": 9.38
   },
   {
-   "sym": "VSEC",
-   "name": "VSE Corporation",
-   "sector": "תעשייה",
+   "sym": "RDN",
+   "name": "Radian Group Inc.",
+   "sector": "פיננסים",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -0.1
-  },
-  {
-   "sym": "FRPT",
-   "name": "Freshpet, Inc.",
-   "sector": "צריכה בסיסית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.1
+   "vol": 4.04
   },
   {
    "sym": "NTCT",
    "name": "NetScout Systems, Inc.",
    "sector": "טכנולוגיה",
    "isTop": false,
+   "vol": 3.96
+  },
+  {
+   "sym": "SEIC",
+   "name": "SEI Investments Company",
+   "sector": "פיננסים",
+   "isTop": false,
+   "vol": 3.64
+  },
+  {
+   "sym": "TDC",
+   "name": "Teradata Corporation",
+   "sector": "טכנולוגיה",
+   "isTop": false,
+   "vol": 2.95
+  },
+  {
+   "sym": "LPG",
+   "name": "Dorian LPG Ltd.",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "vol": 2.87
+  }
+ ],
+ "touch": [
+  {
+   "sym": "PTRN",
+   "name": "Pattern Group Inc. - Series ",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
    "level": "SMA150",
-   "pct": -0.1
+   "pct": -0.0
+  },
+  {
+   "sym": "CVX",
+   "name": "Chevron Corporation",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.0
+  },
+  {
+   "sym": "APH",
+   "name": "Amphenol Corporation",
+   "sector": "טכנולוגיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "SBAC",
+   "name": "SBA Communications Corporati",
+   "sector": "נדל\"ן",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.2
+  },
+  {
+   "sym": "SU",
+   "name": "Suncor Energy  Inc.",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.3
+  },
+  {
+   "sym": "WMB",
+   "name": "Williams Companies, Inc. (Th",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.4
   }
  ]
 }
