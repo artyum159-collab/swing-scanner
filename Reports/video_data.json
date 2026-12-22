@@ -1,18 +1,18 @@
 {
- "date": "2026-12-19",
- "dateHe": "שבת 19/12/2026",
- "tradeDateHe": "יום שישי 18/12/2026",
- "checked": 5292,
- "pctAbove": 26,
+ "date": "2026-12-22",
+ "dateHe": "שלישי 22/12/2026",
+ "tradeDateHe": "יום שני 21/12/2026",
+ "checked": 5303,
+ "pctAbove": 27,
  "counts": {
-  "setup": 86,
-  "today": 49,
-  "touch": 34
+  "setup": 117,
+  "today": 31,
+  "touch": 29
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   35
+   37
   ],
   [
    "טכנולוגיה",
@@ -23,7 +23,7 @@
    30
   ],
   [
-   "צריכה בסיסית",
+   "תעשייה",
    29
   ],
   [
@@ -31,12 +31,12 @@
    27
   ],
   [
-   "תעשייה",
+   "צריכה בסיסית",
    27
   ],
   [
    "תשתיות",
-   26
+   24
   ],
   [
    "פיננסים",
@@ -44,69 +44,73 @@
   ],
   [
    "אנרגיה",
-   20
+   22
   ],
   [
    "נדל\"ן",
-   20
+   22
   ],
   [
    "חומרי גלם",
-   14
+   17
   ]
  ],
  "top": {
   "n": 28,
-  "above": 16,
+  "above": 15,
   "below": [
    "GOOGL",
    "NVDA",
    "TSM",
+   "MU",
    "JPM",
    "XOM",
    "ASML"
   ],
   "between": [
-   "MSFT",
-   "MU",
+   "AMD",
    "JNJ"
   ],
   "setup": [
    "AMZN",
-   "AVGO"
+   "AVGO",
+   "TSLA"
   ],
-  "today": [
-   "TSLA",
-   "AMD"
+  "today": [],
+  "touch": [
+   [
+    "MSFT",
+    "SMA150",
+    -1.6
+   ]
   ],
-  "touch": [],
   "leaders": [
    [
+    "PANW",
+    59.8
+   ],
+   [
     "PLTR",
-    29.4
+    31.0
    ],
    [
     "CSCO",
-    24.1
-   ],
-   [
-    "V",
-    19.2
+    24.2
    ]
   ],
   "entered": [
-   "BRK-B",
-   "PG"
+   "BRK-A",
+   "PANW"
   ],
   "exited": [
-   "BRK-A",
-   "KO"
+   "BRK-B",
+   "PG"
   ],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
-   "NVDA": "NVIDIA Corporation",
    "MSFT": "Microsoft Corporation",
+   "NVDA": "NVIDIA Corporation",
    "AMZN": "Amazon.com, Inc.",
    "SPCX": "Space Exploration Technologies ",
    "ANT": "Anthropic, PBC",
@@ -114,7 +118,7 @@
    "TSM": "Taiwan Semiconductor Manufactur",
    "META": "Meta Platforms, Inc.",
    "TSLA": "Tesla, Inc.",
-   "BRK-B": "Berkshire Hathaway Inc. New",
+   "BRK-A": "Berkshire Hathaway Inc.",
    "LLY": "Eli Lilly and Company",
    "WMT": "Walmart Inc.",
    "SKHY": "SK hynix Inc.",
@@ -130,7 +134,7 @@
    "ABBV": "AbbVie Inc.",
    "PLTR": "Palantir Technologies Inc.",
    "COST": "Costco Wholesale Corporation",
-   "PG": "Procter & Gamble Company (The)"
+   "PANW": "Palo Alto Networks, Inc."
   }
  },
  "setups": [
@@ -139,12 +143,12 @@
    "name": "Arch Capital Group Ltd.",
    "sector": "פיננסים",
    "isTop": false,
-   "close": 100.19000244140625,
-   "stop": 97.06485405524926,
-   "risk": 3.1,
-   "rsi": 36,
+   "close": 100.77999877929688,
+   "stop": 97.77736154800756,
+   "risk": 3.0,
+   "rsi": 39,
    "vol": 4.31,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -156,12 +160,12 @@
    "name": "Howard Hughes Holdings Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
-   "close": 72.08999633789062,
-   "stop": 67.92279847985078,
-   "risk": 5.8,
-   "rsi": 43,
+   "close": 72.5,
+   "stop": 68.36795864135719,
+   "risk": 5.7,
+   "rsi": 44,
    "vol": 3.42,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -173,12 +177,12 @@
    "name": "Cincinnati Financial Corpora",
    "sector": "פיננסים",
    "isTop": false,
-   "close": 176.57000732421875,
-   "stop": 171.20938368136564,
+   "close": 177.1300048828125,
+   "stop": 171.87906831604505,
    "risk": 3.0,
-   "rsi": 39,
+   "rsi": 41,
    "vol": 2.95,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -190,12 +194,12 @@
    "name": "Broadcom Inc.",
    "sector": "טכנולוגיה",
    "isTop": true,
-   "close": 391.04998779296875,
-   "stop": 362.6918376498451,
-   "risk": 7.3,
-   "rsi": 67,
+   "close": 399.7900085449219,
+   "stop": 372.04636768762293,
+   "risk": 6.9,
+   "rsi": 69,
    "vol": 2.93,
-   "days": 1,
+   "days": 2,
    "score": 2,
    "conf": [
     "vol",
@@ -205,72 +209,64 @@
  ],
  "watch": [
   {
-   "sym": "COLD",
-   "name": "Americold Realty Trust, Inc.",
+   "sym": "VST",
+   "name": "Vistra Corp.",
+   "sector": "תשתיות",
+   "isTop": false,
+   "vol": 1.82
+  },
+  {
+   "sym": "RYAAY",
+   "name": "Ryanair Holdings plc",
+   "sector": "תעשייה",
+   "isTop": false,
+   "vol": 1.82
+  },
+  {
+   "sym": "RHP",
+   "name": "Ryman Hospitality Properties",
    "sector": "נדל\"ן",
    "isTop": false,
-   "vol": 9.38
+   "vol": 1.35
   },
   {
-   "sym": "RDN",
-   "name": "Radian Group Inc.",
+   "sym": "CARG",
+   "name": "CarGurus, Inc.",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "vol": 1.34
+  },
+  {
+   "sym": "MCO",
+   "name": "Moody's Corporation",
    "sector": "פיננסים",
    "isTop": false,
-   "vol": 4.04
+   "vol": 1.22
   },
   {
-   "sym": "NTCT",
-   "name": "NetScout Systems, Inc.",
-   "sector": "טכנולוגיה",
+   "sym": "CSGP",
+   "name": "CoStar Group, Inc.",
+   "sector": "נדל\"ן",
    "isTop": false,
-   "vol": 3.96
-  },
-  {
-   "sym": "SEIC",
-   "name": "SEI Investments Company",
-   "sector": "פיננסים",
-   "isTop": false,
-   "vol": 3.64
-  },
-  {
-   "sym": "TDC",
-   "name": "Teradata Corporation",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "vol": 2.95
-  },
-  {
-   "sym": "LPG",
-   "name": "Dorian LPG Ltd.",
-   "sector": "אנרגיה",
-   "isTop": false,
-   "vol": 2.87
+   "vol": 1.2
   }
  ],
  "touch": [
   {
-   "sym": "PTRN",
-   "name": "Pattern Group Inc. - Series ",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.0
-  },
-  {
-   "sym": "CVX",
-   "name": "Chevron Corporation",
-   "sector": "אנרגיה",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.0
-  },
-  {
-   "sym": "APH",
-   "name": "Amphenol Corporation",
+   "sym": "MSFT",
+   "name": "Microsoft Corporation",
    "sector": "טכנולוגיה",
-   "isTop": false,
+   "isTop": true,
    "level": "SMA150",
-   "pct": -0.2
+   "pct": -1.6
+  },
+  {
+   "sym": "HWM",
+   "name": "Howmet Aerospace Inc.",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.0
   },
   {
    "sym": "SBAC",
@@ -278,23 +274,31 @@
    "sector": "נדל\"ן",
    "isTop": false,
    "level": "SMA200",
+   "pct": -0.1
+  },
+  {
+   "sym": "LIN",
+   "name": "Linde plc",
+   "sector": "חומרי גלם",
+   "isTop": false,
+   "level": "SMA150",
    "pct": -0.2
   },
   {
-   "sym": "SU",
-   "name": "Suncor Energy  Inc.",
+   "sym": "DXCM",
+   "name": "DexCom, Inc.",
+   "sector": "בריאות",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "PAA",
+   "name": "Plains All American Pipeline",
    "sector": "אנרגיה",
    "isTop": false,
    "level": "SMA150",
-   "pct": -0.3
-  },
-  {
-   "sym": "WMB",
-   "name": "Williams Companies, Inc. (Th",
-   "sector": "אנרגיה",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.4
+   "pct": -0.2
   }
  ]
 }

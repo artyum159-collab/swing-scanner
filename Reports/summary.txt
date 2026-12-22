@@ -1,6 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שבת 19/12/2026 | נתוני מסחר 18/12/2026
-סט-אפים Top 28: AMZN, AVGO
-סט-אפים גילוי: TXN, SNPS, MPWR, NXPI, KEYS, NTAP, HPQ, FFIV, ENTG, SSNC, AKAM, ZBRA, DT, WEX, KVYO (+69)
-פרצו היום (מעקב): TSLA, AMD, SAP, TEL, ESTC, INGM, QTWO, AGYS, TDC, NTCT, EEFT, VSNT, LOW, RACE, RL
-נגעו מלמטה בממוצע: APH, COHR, JKHY, WK, KN, AMX, PTRN, COCO, LRN, BN, MCO, CRBG, EQH, ISRG, DXCM (+19)
-שינוי ב-Top: נכנסו BRK-B, PG | יצאו BRK-A, KO
+סריקת סווינג כ״ח 28 | יום שלישי 22/12/2026 | נתוני מסחר 21/12/2026
+סט-אפים Top 28: AMZN, AVGO, TSLA
+סט-אפים גילוי: TXN, SAP, SNPS, MPWR, NXPI, TEL, KEYS, NTAP, JBL, HPQ, FFIV, ENTG, SSNC, AKAM, ZBRA (+99)
+פרצו היום (מעקב): APH, AMX, CARG, PDD, PTRN, BN, MCO, AFG, ISRG, NOC, CP, RYAAY, LTM, HII, VVX
+נגעו מלמטה בממוצע: MSFT, NOVT, HSAI, PHIN, SYY, CRBG, EQH, FHI, DXCM, DE, PH, HWM, WTS, MSM, FELE (+14)
+שינוי ב-Top: נכנסו BRK-A, PANW | יצאו BRK-B, PG
