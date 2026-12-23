@@ -1,6 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שלישי 22/12/2026 | נתוני מסחר 21/12/2026
+סריקת סווינג כ״ח 28 | יום רביעי 23/12/2026 | נתוני מסחר 22/12/2026
 סט-אפים Top 28: AMZN, AVGO, TSLA
 סט-אפים גילוי: TXN, SAP, SNPS, MPWR, NXPI, TEL, KEYS, NTAP, JBL, HPQ, FFIV, ENTG, SSNC, AKAM, ZBRA (+99)
-פרצו היום (מעקב): APH, AMX, CARG, PDD, PTRN, BN, MCO, AFG, ISRG, NOC, CP, RYAAY, LTM, HII, VVX
+פרצו היום (מעקב): CVX, APH, AMX, CARG, PDD, PTRN, BN, MCO, AFG, ISRG, NOC, CP, RYAAY, LTM, HII
 נגעו מלמטה בממוצע: MSFT, NOVT, HSAI, PHIN, SYY, CRBG, EQH, FHI, DXCM, DE, PH, HWM, WTS, MSM, FELE (+14)
-שינוי ב-Top: נכנסו BRK-A, PANW | יצאו BRK-B, PG
+שינוי ב-Top: נכנסו CVX | יצאו PANW

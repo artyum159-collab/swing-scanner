@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
- "dateHe": "שלישי 22/12/2026",
- "tradeDateHe": "יום שני 21/12/2026",
- "checked": 5303,
+ "date": "2026-12-23",
+ "dateHe": "רביעי 23/12/2026",
+ "tradeDateHe": "יום שלישי 22/12/2026",
+ "checked": 5353,
  "pctAbove": 27,
  "counts": {
   "setup": 117,
-  "today": 31,
+  "today": 32,
   "touch": 29
  },
  "sectors": [
@@ -35,15 +35,15 @@
    27
   ],
   [
+   "אנרגיה",
+   23
+  ],
+  [
    "תשתיות",
-   24
+   23
   ],
   [
    "פיננסים",
-   22
-  ],
-  [
-   "אנרגיה",
    22
   ],
   [
@@ -76,7 +76,9 @@
    "AVGO",
    "TSLA"
   ],
-  "today": [],
+  "today": [
+   "CVX"
+  ],
   "touch": [
    [
     "MSFT",
@@ -86,25 +88,23 @@
   ],
   "leaders": [
    [
-    "PANW",
-    59.8
-   ],
-   [
     "PLTR",
     31.0
    ],
    [
     "CSCO",
     24.2
+   ],
+   [
+    "V",
+    20.2
    ]
   ],
   "entered": [
-   "BRK-A",
-   "PANW"
+   "CVX"
   ],
   "exited": [
-   "BRK-B",
-   "PG"
+   "PANW"
   ],
   "names": {
    "AAPL": "Apple Inc.",
@@ -113,19 +113,19 @@
    "NVDA": "NVIDIA Corporation",
    "AMZN": "Amazon.com, Inc.",
    "SPCX": "Space Exploration Technologies ",
-   "ANT": "Anthropic, PBC",
-   "AVGO": "Broadcom Inc.",
-   "TSM": "Taiwan Semiconductor Manufactur",
    "META": "Meta Platforms, Inc.",
+   "AVGO": "Broadcom Inc.",
+   "ANT": "Anthropic, PBC",
+   "TSM": "Taiwan Semiconductor Manufactur",
    "TSLA": "Tesla, Inc.",
    "BRK-A": "Berkshire Hathaway Inc.",
    "LLY": "Eli Lilly and Company",
    "WMT": "Walmart Inc.",
    "SKHY": "SK hynix Inc.",
    "MU": "Micron Technology, Inc.",
-   "AMD": "Advanced Micro Devices, Inc.",
-   "JPM": "JP Morgan Chase & Co.",
    "V": "Visa Inc.",
+   "JPM": "JP Morgan Chase & Co.",
+   "AMD": "Advanced Micro Devices, Inc.",
    "XOM": "ExxonMobil Holdings Corporation",
    "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
@@ -134,7 +134,7 @@
    "ABBV": "AbbVie Inc.",
    "PLTR": "Palantir Technologies Inc.",
    "COST": "Costco Wholesale Corporation",
-   "PANW": "Palo Alto Networks, Inc."
+   "CVX": "Chevron Corporation"
   }
  },
  "setups": [
@@ -213,7 +213,7 @@
    "name": "Vistra Corp.",
    "sector": "תשתיות",
    "isTop": false,
-   "vol": 1.82
+   "vol": 1.83
   },
   {
    "sym": "RYAAY",
@@ -248,7 +248,7 @@
    "name": "CoStar Group, Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
-   "vol": 1.2
+   "vol": 1.21
   }
  ],
  "touch": [
