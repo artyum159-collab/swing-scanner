@@ -1,25 +1,37 @@
 {
- "date": "2026-12-24",
- "dateHe": "חמישי 24/12/2026",
- "tradeDateHe": "יום רביעי 23/12/2026",
- "checked": 5356,
- "pctAbove": 27,
+ "date": "2026-12-25",
+ "dateHe": "שישי 25/12/2026",
+ "tradeDateHe": "יום חמישי 24/12/2026",
+ "checked": 5269,
+ "pctAbove": 28,
  "counts": {
-  "setup": 148,
-  "today": 33,
-  "touch": 39
+  "setup": 162,
+  "today": 43,
+  "touch": 36
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   37
-  ],
-  [
-   "תעשייה",
-   30
+   38
   ],
   [
    "תשתיות",
+   38
+  ],
+  [
+   "תעשייה",
+   32
+  ],
+  [
+   "צריכה בסיסית",
+   31
+  ],
+  [
+   "בריאות",
+   30
+  ],
+  [
+   "נדל\"ן",
    30
   ],
   [
@@ -27,19 +39,7 @@
    29
   ],
   [
-   "בריאות",
-   29
-  ],
-  [
-   "צריכה בסיסית",
-   28
-  ],
-  [
    "אנרגיה",
-   27
-  ],
-  [
-   "נדל\"ן",
    27
   ],
   [
@@ -48,11 +48,11 @@
   ],
   [
    "פיננסים",
-   22
+   24
   ],
   [
    "חומרי גלם",
-   16
+   17
   ]
  ],
  "top": {
@@ -67,7 +67,6 @@
    "ASML"
   ],
   "between": [
-   "MSFT",
    "AMD",
    "JNJ"
   ],
@@ -78,11 +77,17 @@
    "XOM"
   ],
   "today": [],
-  "touch": [],
+  "touch": [
+   [
+    "MSFT",
+    "SMA150",
+    -0.1
+   ]
+  ],
   "leaders": [
    [
     "PANW",
-    59.1
+    59.7
    ],
    [
     "PLTR",
@@ -90,15 +95,11 @@
    ],
    [
     "CSCO",
-    23.2
+    24.9
    ]
   ],
-  "entered": [
-   "PANW"
-  ],
-  "exited": [
-   "CVX"
-  ],
+  "entered": [],
+  "exited": [],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
@@ -122,8 +123,8 @@
    "XOM": "ExxonMobil Holdings Corporation",
    "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
-   "ASML": "ASML Holding N.V. - New York Re",
    "CSCO": "Cisco Systems, Inc.",
+   "ASML": "ASML Holding N.V. - New York Re",
    "ABBV": "AbbVie Inc.",
    "PLTR": "Palantir Technologies Inc.",
    "COST": "Costco Wholesale Corporation",
@@ -132,16 +133,33 @@
  },
  "setups": [
   {
+   "sym": "AKO-A",
+   "name": "Embotelladora Andina S.A.",
+   "sector": "צריכה בסיסית",
+   "isTop": false,
+   "close": 23.489999771118164,
+   "stop": 22.882048215824053,
+   "risk": 2.6,
+   "rsi": 53,
+   "vol": 17.09,
+   "days": 1,
+   "score": 2,
+   "conf": [
+    "vol",
+    "rsi"
+   ]
+  },
+  {
    "sym": "ACGL",
    "name": "Arch Capital Group Ltd.",
    "sector": "פיננסים",
    "isTop": false,
-   "close": 102.37000274658203,
-   "stop": 99.5254581703129,
-   "risk": 2.8,
-   "rsi": 46,
+   "close": 103.31999969482422,
+   "stop": 100.55542324223639,
+   "risk": 2.7,
+   "rsi": 50,
    "vol": 4.31,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -153,12 +171,12 @@
    "name": "Howard Hughes Holdings Inc.",
    "sector": "נדל\"ן",
    "isTop": false,
-   "close": 73.51000213623047,
-   "stop": 69.49349668782274,
-   "risk": 5.5,
-   "rsi": 47,
+   "close": 73.93000030517578,
+   "stop": 70.06645953165348,
+   "risk": 5.2,
+   "rsi": 48,
    "vol": 3.42,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
@@ -170,128 +188,111 @@
    "name": "JBT Marel Corporation",
    "sector": "תעשייה",
    "isTop": false,
-   "close": 131.47999572753906,
-   "stop": 125.56632094284478,
-   "risk": 4.5,
+   "close": 131.49000549316406,
+   "stop": 125.83694928963081,
+   "risk": 4.3,
    "rsi": 66,
    "vol": 3.18,
-   "days": 4,
+   "days": 5,
    "score": 2,
    "conf": [
     "vol",
     "res"
    ]
-  },
-  {
-   "sym": "CINF",
-   "name": "Cincinnati Financial Corpora",
-   "sector": "פיננסים",
-   "isTop": false,
-   "close": 178.64999389648438,
-   "stop": 173.69321636091823,
-   "risk": 2.8,
-   "rsi": 44,
-   "vol": 2.95,
-   "days": 4,
-   "score": 2,
-   "conf": [
-    "vol",
-    "rsi"
-   ]
   }
  ],
  "watch": [
   {
-   "sym": "AKO-A",
-   "name": "Embotelladora Andina S.A.",
-   "sector": "צריכה בסיסית",
+   "sym": "HSAI",
+   "name": "Hesai Group",
+   "sector": "צריכה מחזורית",
    "isTop": false,
-   "vol": 17.09
+   "vol": 1.6
   },
   {
-   "sym": "ESNT",
-   "name": "Essent Group Ltd.",
+   "sym": "MKL",
+   "name": "Markel Group Inc.",
    "sector": "פיננסים",
    "isTop": false,
-   "vol": 1.85
+   "vol": 0.68
   },
   {
-   "sym": "EGP",
-   "name": "EastGroup Properties, Inc.",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "vol": 1.32
-  },
-  {
-   "sym": "SHC",
-   "name": "Sotera Health Company",
-   "sector": "בריאות",
-   "isTop": false,
-   "vol": 1.24
-  },
-  {
-   "sym": "ENTG",
-   "name": "Entegris, Inc.",
+   "sym": "LYFT",
+   "name": "Lyft, Inc.",
    "sector": "טכנולוגיה",
    "isTop": false,
-   "vol": 1.12
+   "vol": 0.55
   },
   {
-   "sym": "MSM",
-   "name": "MSC Industrial Direct Compan",
-   "sector": "תעשייה",
+   "sym": "CRBG",
+   "name": "Corebridge Financial Inc.",
+   "sector": "פיננסים",
    "isTop": false,
-   "vol": 1.04
+   "vol": 0.55
+  },
+  {
+   "sym": "EPD",
+   "name": "Enterprise Products Partners",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "vol": 0.48
+  },
+  {
+   "sym": "KYN",
+   "name": "Kayne Anderson MLP/Midstream",
+   "sector": "פיננסים",
+   "isTop": false,
+   "vol": 0.48
   }
  ],
  "touch": [
   {
-   "sym": "D",
-   "name": "Dominion Energy, Inc.",
-   "sector": "תשתיות",
-   "isTop": false,
+   "sym": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "טכנולוגיה",
+   "isTop": true,
    "level": "SMA150",
-   "pct": -0.0
+   "pct": -0.1
   },
   {
-   "sym": "GATX",
-   "name": "GATX Corporation",
-   "sector": "תעשייה",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.0
-  },
-  {
-   "sym": "CBRE",
-   "name": "CBRE Group Inc",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.0
-  },
-  {
-   "sym": "DAL",
-   "name": "Delta Air Lines, Inc.",
-   "sector": "תעשייה",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.0
-  },
-  {
-   "sym": "ALV",
-   "name": "Autoliv, Inc.",
+   "sym": "ORLY",
+   "name": "O'Reilly Automotive, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
+   "level": "SMA200",
+   "pct": -0.0
+  },
+  {
+   "sym": "APD",
+   "name": "Air Products and Chemicals, ",
+   "sector": "חומרי גלם",
+   "isTop": false,
    "level": "SMA150",
    "pct": -0.1
   },
   {
-   "sym": "DXCM",
-   "name": "DexCom, Inc.",
-   "sector": "בריאות",
+   "sym": "INVH",
+   "name": "Invitation Homes Inc.",
+   "sector": "נדל\"ן",
    "isTop": false,
    "level": "SMA150",
-   "pct": -0.1
+   "pct": -0.2
+  },
+  {
+   "sym": "AIG",
+   "name": "American International Group",
+   "sector": "פיננסים",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -0.2
+  },
+  {
+   "sym": "ECHO",
+   "name": "EchoStar Corporation",
+   "sector": "תקשורת ומדיה",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -0.2
   }
  ]
 }
