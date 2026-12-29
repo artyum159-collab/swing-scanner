@@ -1,5 +1,6 @@
-סריקת סווינג כ״ח 28 | יום שבת 26/12/2026 | נתוני מסחר 24/12/2026
-סט-אפים Top 28: AMZN, AVGO, TSLA, XOM
-סט-אפים גילוי: TXN, SAP, NXPI, TEL, NTAP, SSNC, AKAM, ZBRA, JKHY, WEX, QTWO, TDC, NTCT, EEFT, AMX (+143)
-פרצו היום (מעקב): PAYX, LYFT, T, ALV, GPK, HSAI, PHIN, BTI, BF-B, PPC, AON, MKL, CRBG, EQH, FHI
-נגעו מלמטה בממוצע: MSFT, IT, NOVT, FOUR, ECHO, ORLY, OPLN, DOO, AMBP, PEP, AIG, WF, AEG, MIAX, GDV (+21)
+סריקת סווינג כ״ח 28 | יום שלישי 29/12/2026 | נתוני מסחר 28/12/2026
+סט-אפים Top 28: TSLA, XOM, CVX
+סט-אפים גילוי: SAP, TEL, PAYX, JKHY, LYFT, QTWO, TDC, NTCT, EEFT, T, AMX, BZ, VSNT, HD, PDD (+129)
+פרצו היום (מעקב): ENTG, ESTC, NOVT, ORLY, H, TXRH, SIG, MZTI, AIG, AEG, GMED, FDX, APD, BRX, AGNCM
+נגעו מלמטה בממוצע: MSFT, JNJ, IT, FOUR, TPR, OPLN, PLNT, DOO, PEP, HSY, AXS, HTGC, HLN, ZTS, XPO (+13)
+שינוי ב-Top: נכנסו CVX | יצאו PANW
