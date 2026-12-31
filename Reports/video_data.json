@@ -1,58 +1,58 @@
 {
- "date": "2026-12-30",
- "dateHe": "רביעי 30/12/2026",
- "tradeDateHe": "יום שלישי 29/12/2026",
- "checked": 5250,
- "pctAbove": 28,
+ "date": "2026-12-31",
+ "dateHe": "חמישי 31/12/2026",
+ "tradeDateHe": "יום רביעי 30/12/2026",
+ "checked": 5298,
+ "pctAbove": 26,
  "counts": {
-  "setup": 108,
-  "today": 6,
-  "touch": 17
+  "setup": 48,
+  "today": 3,
+  "touch": 15
  },
  "sectors": [
   [
    "תקשורת ומדיה",
-   37
-  ],
-  [
-   "תשתיות",
-   33
-  ],
-  [
-   "תעשייה",
-   31
-  ],
-  [
-   "נדל\"ן",
-   30
+   36
   ],
   [
    "טכנולוגיה",
    29
   ],
   [
-   "אנרגיה",
+   "תעשייה",
    29
   ],
   [
-   "בריאות",
+   "אנרגיה",
    28
+  ],
+  [
+   "בריאות",
+   26
   ],
   [
    "צריכה בסיסית",
-   28
+   26
   ],
   [
    "צריכה מחזורית",
-   27
+   25
   ],
   [
-   "פיננסים",
+   "נדל\"ן",
    24
   ],
   [
+   "תשתיות",
+   24
+  ],
+  [
+   "פיננסים",
+   21
+  ],
+  [
    "חומרי גלם",
-   16
+   14
   ]
  ],
  "top": {
@@ -67,40 +67,43 @@
    "ASML"
   ],
   "between": [
-   "MSFT",
    "AMD"
   ],
   "setup": [
-   "XOM",
-   "CVX"
+   "XOM"
   ],
   "today": [],
   "touch": [
    [
+    "MSFT",
+    "SMA150",
+    -1.3
+   ],
+   [
     "JNJ",
     "SMA150",
-    -0.1
+    -0.8
    ]
   ],
   "leaders": [
    [
+    "PANW",
+    64.0
+   ],
+   [
     "PLTR",
-    30.8
+    33.3
    ],
    [
     "CSCO",
-    25.9
-   ],
-   [
-    "V",
-    23.0
+    27.8
    ]
   ],
   "entered": [
-   "BRK-B"
+   "PANW"
   ],
   "exited": [
-   "BRK-A"
+   "CVX"
   ],
   "names": {
    "AAPL": "Apple Inc.",
@@ -130,52 +133,36 @@
    "ABBV": "AbbVie Inc.",
    "PLTR": "Palantir Technologies Inc.",
    "COST": "Costco Wholesale Corporation",
-   "CVX": "Chevron Corporation"
+   "PANW": "Palo Alto Networks, Inc."
   }
  },
  "setups": [
-  {
-   "sym": "AGNCM",
-   "name": "AGNC Investment Corp. - Depo",
-   "sector": "נדל\"ן",
-   "isTop": false,
-   "close": 24.75,
-   "stop": 24.254131941223108,
-   "risk": 2.0,
-   "rsi": 72,
-   "vol": 2.5,
-   "days": 1,
-   "score": 1,
-   "conf": [
-    "vol"
-   ]
-  },
   {
    "sym": "RLI",
    "name": "RLI Corp.",
    "sector": "פיננסים",
    "isTop": false,
-   "close": 61.849998474121094,
-   "stop": 59.72050371906794,
+   "close": 62.130001068115234,
+   "stop": 60.045470224137304,
    "risk": 3.4,
-   "rsi": 36,
+   "rsi": 39,
    "vol": 1.3,
-   "days": 4,
+   "days": 5,
    "score": 1,
    "conf": [
     "rsi"
    ]
   },
   {
-   "sym": "SOBO",
-   "name": "South Bow Corporation",
-   "sector": "אנרגיה",
+   "sym": "JBS",
+   "name": "JBS N.V.",
+   "sector": "צריכה בסיסית",
    "isTop": false,
-   "close": 37.08000183105469,
-   "stop": 35.949964160378876,
-   "risk": 3.0,
-   "rsi": 68,
-   "vol": 1.15,
+   "close": 14.270000457763672,
+   "stop": 13.495422318064904,
+   "risk": 5.4,
+   "rsi": 65,
+   "vol": 1.26,
    "days": 5,
    "score": 1,
    "conf": [
@@ -183,15 +170,31 @@
    ]
   },
   {
-   "sym": "AFG",
-   "name": "American Financial Group, In",
-   "sector": "פיננסים",
+   "sym": "PPC",
+   "name": "Pilgrim's Pride Corporation",
+   "sector": "צריכה בסיסית",
    "isTop": false,
-   "close": 147.8000030517578,
-   "stop": 144.0966162939115,
-   "risk": 2.5,
-   "rsi": 44,
-   "vol": 1.08,
+   "close": 31.280000686645508,
+   "stop": 29.500421949498993,
+   "risk": 5.7,
+   "rsi": 61,
+   "vol": 1.25,
+   "days": 3,
+   "score": 1,
+   "conf": [
+    "res"
+   ]
+  },
+  {
+   "sym": "PAGP",
+   "name": "Plains GP Holdings, L.P.",
+   "sector": "אנרגיה",
+   "isTop": false,
+   "close": 26.329999923706055,
+   "stop": 25.720846386302757,
+   "risk": 2.3,
+   "rsi": 57,
+   "vol": 1.07,
    "days": 5,
    "score": 1,
    "conf": [
@@ -201,46 +204,25 @@
  ],
  "watch": [
   {
-   "sym": "BP",
-   "name": "BP p.l.c.",
-   "sector": "אנרגיה",
-   "isTop": false,
-   "vol": 1.14
-  },
-  {
-   "sym": "PBF",
-   "name": "PBF Energy Inc.",
-   "sector": "אנרגיה",
-   "isTop": false,
-   "vol": 0.68
-  },
-  {
-   "sym": "FIZZ",
-   "name": "National Beverage Corp.",
+   "sym": "TAP-A",
+   "name": "Molson Coors Beverage Compan",
    "sector": "צריכה בסיסית",
    "isTop": false,
-   "vol": 0.64
+   "vol": 3.2
   },
   {
-   "sym": "DKL",
-   "name": "Delek Logistics Partners, L.",
-   "sector": "אנרגיה",
+   "sym": "DAL",
+   "name": "Delta Air Lines, Inc.",
+   "sector": "תעשייה",
    "isTop": false,
-   "vol": 0.56
+   "vol": 1.11
   },
   {
-   "sym": "JAZZ",
-   "name": "Jazz Pharmaceuticals plc",
-   "sector": "בריאות",
+   "sym": "NCLH",
+   "name": "Norwegian Cruise Line Holdin",
+   "sector": "צריכה מחזורית",
    "isTop": false,
-   "vol": 0.52
-  },
-  {
-   "sym": "IT",
-   "name": "Gartner, Inc.",
-   "sector": "טכנולוגיה",
-   "isTop": false,
-   "vol": 0.44
+   "vol": 1.02
   }
  ],
  "touch": [
@@ -250,39 +232,23 @@
    "sector": "בריאות",
    "isTop": true,
    "level": "SMA150",
-   "pct": -0.1
+   "pct": -0.8
   },
   {
-   "sym": "TPR",
-   "name": "Tapestry, Inc.",
-   "sector": "צריכה מחזורית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.0
+   "sym": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "טכנולוגיה",
+   "isTop": true,
+   "level": "SMA150",
+   "pct": -1.3
   },
   {
-   "sym": "PEP",
-   "name": "Pepsico, Inc.",
-   "sector": "צריכה בסיסית",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.2
-  },
-  {
-   "sym": "CNC",
-   "name": "Centene Corporation",
-   "sector": "בריאות",
+   "sym": "LUV",
+   "name": "Southwest Airlines Company",
+   "sector": "תעשייה",
    "isTop": false,
    "level": "SMA150",
-   "pct": -0.2
-  },
-  {
-   "sym": "WF",
-   "name": "Woori Financial Group Inc.",
-   "sector": "פיננסים",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.3
+   "pct": -0.5
   },
   {
    "sym": "MMS",
@@ -290,7 +256,23 @@
    "sector": "תעשייה",
    "isTop": false,
    "level": "SMA200",
-   "pct": -0.3
+   "pct": -0.6
+  },
+  {
+   "sym": "TPR",
+   "name": "Tapestry, Inc.",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -1.0
+  },
+  {
+   "sym": "UTF",
+   "name": "Cohen & Steers Infrastructur",
+   "sector": "פיננסים",
+   "isTop": false,
+   "level": "SMA200",
+   "pct": -1.1
   }
  ]
 }
