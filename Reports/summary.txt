@@ -1,6 +1,5 @@
-סריקת סווינג כ״ח 28 | יום חמישי 31/12/2026 | נתוני מסחר 30/12/2026
-סט-אפים Top 28: XOM
-סט-אפים גילוי: PAYX, IT, JKHY, ESTC, T, ORLY, TSCO, AVY, TXRH, GPK, JBS, PPC, MZTI, BN, MKL (+32)
-פרצו היום (מעקב): NCLH, TAP-A, DAL
-נגעו מלמטה בממוצע: MSFT, JNJ, TPR, REYN, OPLN, PLNT, PEP, HSY, UTF, CNC, CHE, UAL, LUV, MMS, HCC
-שינוי ב-Top: נכנסו PANW | יצאו CVX
+סריקת סווינג כ״ח 28 | יום שישי 01/01/2027 | נתוני מסחר 31/12/2026
+סט-אפים Top 28: אין
+סט-אפים גילוי: PAYX, ESTC, T, TSCO, AVY, TAP-A, PPC, MZTI, MKL, KYN, MRK, DXCM, UNP, NSC, KBR (+2)
+פרצו היום (מעקב): KOF, FRPT, BP, PBF
+נגעו מלמטה בממוצע: TPR, REYN, CNC, VVX, CNQ

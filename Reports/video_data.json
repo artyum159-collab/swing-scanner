@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31",
- "dateHe": "חמישי 31/12/2026",
- "tradeDateHe": "יום רביעי 30/12/2026",
- "checked": 5298,
- "pctAbove": 26,
+ "date": "2027-01-01",
+ "dateHe": "שישי 01/01/2027",
+ "tradeDateHe": "יום חמישי 31/12/2026",
+ "checked": 5301,
+ "pctAbove": 24,
  "counts": {
-  "setup": 48,
-  "today": 3,
-  "touch": 15
+  "setup": 17,
+  "today": 4,
+  "touch": 5
  },
  "sectors": [
   [
@@ -15,16 +15,12 @@
    36
   ],
   [
-   "טכנולוגיה",
-   29
-  ],
-  [
-   "תעשייה",
-   29
-  ],
-  [
    "אנרגיה",
    28
+  ],
+  [
+   "טכנולוגיה",
+   27
   ],
   [
    "בריאות",
@@ -35,24 +31,28 @@
    26
   ],
   [
-   "צריכה מחזורית",
-   25
+   "תעשייה",
+   26
   ],
   [
-   "נדל\"ן",
-   24
+   "צריכה מחזורית",
+   23
   ],
   [
    "תשתיות",
-   24
+   22
   ],
   [
    "פיננסים",
    21
   ],
   [
+   "נדל\"ן",
+   16
+  ],
+  [
    "חומרי גלם",
-   14
+   11
   ]
  ],
  "top": {
@@ -67,44 +67,29 @@
    "ASML"
   ],
   "between": [
-   "AMD"
+   "MSFT",
+   "AMD",
+   "JNJ"
   ],
-  "setup": [
-   "XOM"
-  ],
+  "setup": [],
   "today": [],
-  "touch": [
-   [
-    "MSFT",
-    "SMA150",
-    -1.3
-   ],
-   [
-    "JNJ",
-    "SMA150",
-    -0.8
-   ]
-  ],
+  "touch": [],
   "leaders": [
    [
     "PANW",
-    64.0
+    60.4
    ],
    [
     "PLTR",
-    33.3
+    31.5
    ],
    [
     "CSCO",
-    27.8
+    24.6
    ]
   ],
-  "entered": [
-   "PANW"
-  ],
-  "exited": [
-   "CVX"
-  ],
+  "entered": [],
+  "exited": [],
   "names": {
    "AAPL": "Apple Inc.",
    "GOOGL": "Alphabet Inc.",
@@ -120,11 +105,11 @@
    "BRK-B": "Berkshire Hathaway Inc. New",
    "LLY": "Eli Lilly and Company",
    "WMT": "Walmart Inc.",
-   "V": "Visa Inc.",
    "SKHY": "SK hynix Inc.",
    "JPM": "JP Morgan Chase & Co.",
-   "MU": "Micron Technology, Inc.",
+   "V": "Visa Inc.",
    "AMD": "Advanced Micro Devices, Inc.",
+   "MU": "Micron Technology, Inc.",
    "XOM": "ExxonMobil Holdings Corporation",
    "JNJ": "Johnson & Johnson",
    "MA": "Mastercard Incorporated",
@@ -138,34 +123,19 @@
  },
  "setups": [
   {
-   "sym": "RLI",
-   "name": "RLI Corp.",
-   "sector": "פיננסים",
-   "isTop": false,
-   "close": 62.130001068115234,
-   "stop": 60.045470224137304,
-   "risk": 3.4,
-   "rsi": 39,
-   "vol": 1.3,
-   "days": 5,
-   "score": 1,
-   "conf": [
-    "rsi"
-   ]
-  },
-  {
-   "sym": "JBS",
-   "name": "JBS N.V.",
+   "sym": "TAP-A",
+   "name": "Molson Coors Beverage Compan",
    "sector": "צריכה בסיסית",
    "isTop": false,
-   "close": 14.270000457763672,
-   "stop": 13.495422318064904,
-   "risk": 5.4,
-   "rsi": 65,
-   "vol": 1.26,
-   "days": 5,
-   "score": 1,
+   "close": 49.599998474121094,
+   "stop": 47.00060581501049,
+   "risk": 5.2,
+   "rsi": 69,
+   "vol": 3.2,
+   "days": 1,
+   "score": 2,
    "conf": [
+    "vol",
     "res"
    ]
   },
@@ -174,28 +144,44 @@
    "name": "Pilgrim's Pride Corporation",
    "sector": "צריכה בסיסית",
    "isTop": false,
-   "close": 31.280000686645508,
-   "stop": 29.500421949498993,
-   "risk": 5.7,
+   "close": 31.18000030517578,
+   "stop": 29.465391485999778,
+   "risk": 5.5,
    "rsi": 61,
    "vol": 1.25,
-   "days": 3,
+   "days": 4,
    "score": 1,
    "conf": [
     "res"
    ]
   },
   {
-   "sym": "PAGP",
-   "name": "Plains GP Holdings, L.P.",
+   "sym": "APA",
+   "name": "APA Corporation",
    "sector": "אנרגיה",
    "isTop": false,
-   "close": 26.329999923706055,
-   "stop": 25.720846386302757,
-   "risk": 2.3,
-   "rsi": 57,
-   "vol": 1.07,
+   "close": 42.63999938964844,
+   "stop": 40.657730447202624,
+   "risk": 4.6,
+   "rsi": 49,
+   "vol": 0.9,
    "days": 5,
+   "score": 1,
+   "conf": [
+    "rsi"
+   ]
+  },
+  {
+   "sym": "MKL",
+   "name": "Markel Group Inc.",
+   "sector": "פיננסים",
+   "isTop": false,
+   "close": 1873.0400390625,
+   "stop": 1831.2383167698406,
+   "risk": 2.2,
+   "rsi": 48,
+   "vol": 0.74,
+   "days": 4,
    "score": 1,
    "conf": [
     "rsi"
@@ -204,75 +190,74 @@
  ],
  "watch": [
   {
-   "sym": "TAP-A",
-   "name": "Molson Coors Beverage Compan",
+   "sym": "FRPT",
+   "name": "Freshpet, Inc.",
    "sector": "צריכה בסיסית",
    "isTop": false,
-   "vol": 3.2
+   "vol": 0.82
   },
   {
-   "sym": "DAL",
-   "name": "Delta Air Lines, Inc.",
-   "sector": "תעשייה",
+   "sym": "PBF",
+   "name": "PBF Energy Inc.",
+   "sector": "אנרגיה",
    "isTop": false,
-   "vol": 1.11
+   "vol": 0.78
   },
   {
-   "sym": "NCLH",
-   "name": "Norwegian Cruise Line Holdin",
-   "sector": "צריכה מחזורית",
+   "sym": "BP",
+   "name": "BP p.l.c.",
+   "sector": "אנרגיה",
    "isTop": false,
-   "vol": 1.02
+   "vol": 0.58
+  },
+  {
+   "sym": "KOF",
+   "name": "Coca Cola Femsa S.A.B. de C.",
+   "sector": "צריכה בסיסית",
+   "isTop": false,
+   "vol": 0.37
   }
  ],
  "touch": [
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "sector": "בריאות",
-   "isTop": true,
-   "level": "SMA150",
-   "pct": -0.8
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft Corporation",
-   "sector": "טכנולוגיה",
-   "isTop": true,
-   "level": "SMA150",
-   "pct": -1.3
-  },
-  {
-   "sym": "LUV",
-   "name": "Southwest Airlines Company",
-   "sector": "תעשייה",
-   "isTop": false,
-   "level": "SMA150",
-   "pct": -0.5
-  },
-  {
-   "sym": "MMS",
-   "name": "Maximus, Inc.",
-   "sector": "תעשייה",
-   "isTop": false,
-   "level": "SMA200",
-   "pct": -0.6
-  },
   {
    "sym": "TPR",
    "name": "Tapestry, Inc.",
    "sector": "צריכה מחזורית",
    "isTop": false,
    "level": "SMA200",
-   "pct": -1.0
+   "pct": -1.2
   },
   {
-   "sym": "UTF",
-   "name": "Cohen & Steers Infrastructur",
-   "sector": "פיננסים",
+   "sym": "CNQ",
+   "name": "Canadian Natural Resources L",
+   "sector": "אנרגיה",
    "isTop": false,
-   "level": "SMA200",
-   "pct": -1.1
+   "level": "SMA150",
+   "pct": -1.3
+  },
+  {
+   "sym": "CNC",
+   "name": "Centene Corporation",
+   "sector": "בריאות",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -1.6
+  },
+  {
+   "sym": "VVX",
+   "name": "V2X, Inc.",
+   "sector": "תעשייה",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -2.4
+  },
+  {
+   "sym": "REYN",
+   "name": "Reynolds Consumer Products I",
+   "sector": "צריכה מחזורית",
+   "isTop": false,
+   "level": "SMA150",
+   "pct": -3.9
   }
  ]
 }
